@@ -143,6 +143,48 @@ h1{
   color:#FFFFFF;
 }
 header p{margin:0;color:#F3DFC8;font-size:15px}
+.author-bar{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top:11px;
+}
+.author-credit{
+  font-size:13.5px;
+  font-weight:600;
+  color:#F3DFC8;
+  letter-spacing:0.01em;
+}
+.author-credit strong{
+  font-weight:850;
+  letter-spacing:0.06em;
+  color:var(--gold-400);
+}
+.zalo-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:4px 12px;
+  border-radius:99px;
+  background:rgba(38,19,10,0.48);
+  border:1px solid rgba(251,191,36,0.52);
+  color:#FFF4E0;
+  font-size:13px;
+  font-weight:750;
+  text-decoration:none;
+  line-height:1.35;
+  box-shadow:0 2px 6px rgba(0,0,0,0.18);
+  transition:background .15s,border-color .15s,transform .1s,box-shadow .15s;
+}
+.zalo-pill:hover{
+  background:rgba(251,191,36,0.22);
+  border-color:var(--gold-400);
+  color:#FFFFFF;
+  box-shadow:0 3px 10px rgba(0,0,0,0.24);
+}
+.zalo-pill:active{transform:translateY(1px)}
+.zalo-pill:focus-visible{outline:2px solid var(--gold-400);outline-offset:2px}
 main{max-width:1000px;width:100%;margin:20px auto;padding:0 14px 32px;flex:1}
 .panel,.question-card{
   background:var(--surface);
@@ -466,6 +508,13 @@ footer{
     </div>
     <h1>ÔN TẬP CHỦ NGHĨA XÃ HỘI KHOA HỌC – 80 CÂU</h1>
     <p>Phân phần theo số đáp án đúng · Thi tổng hợp · Theo dõi câu sai</p>
+    <div class="author-bar">
+      <span class="author-credit">Số hóa &amp; Phát triển: <strong>DYNAMO</strong></span>
+      <a class="zalo-pill" href="https://zalo.me/0393850549" target="_blank" rel="noopener noreferrer" aria-label="Kết nối Zalo DYNAMO">
+        <span aria-hidden="true">💬</span>
+        <span>Kết nối Zalo →</span>
+      </a>
+    </div>
   </div>
 </header>
 
@@ -601,7 +650,7 @@ footer{
       <span>DYNA<em>MO</em></span>
     </span>
     <span>·</span>
-    <span>Nền tảng Ôn tập &amp; Thi thử Trắc nghiệm Chuyên sâu</span>
+    <span>Nền tảng Ôn tập &amp; Thi thử Trắc nghiệm của Dynamo</span>
   </div>
 </footer>
 
