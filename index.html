@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4E2712">
+<title>ÔN TẬP CHỦ NGHĨA XÃ HỘI KHOA HỌC – 80 CÂU | DYNAMO</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 68 68'%3E%3Crect width='68' height='68' rx='15' fill='%233B1E0E'/%3E%3Cpath fill='%23FFFFFF' d='M11 10 H34 L29 21 H22 V41 L11 56 Z'/%3E%3Cpath fill='%23FFFFFF' d='M41.5 10.8 C53 13 60 22 60 34 C60 47.5 50.5 57 36 57 H21.5 L27.5 46 H35 C43.2 46 48.5 41.3 48.5 34 C48.5 27.1 43.8 22.4 36.8 21.3 Z'/%3E%3Cpolygon fill='%23FBBF24' points='38.5,10 23.5,36 33,36 25.5,57 44,31 34.5,31'/%3E%3C/svg%3E">
+<style>
+:root{
+  --earth-950:#26130A;
+  --earth-900:#3B1E0E;
+  --earth-800:#5A2D14;
+  --amber-700:#8F4318;
+  --amber-600:#AD511D;
+  --gold-500:#D98A26;
+  --gold-400:#FBBF24;
+  --pale:#FDF3E6;
+  --pale-strong:#F9E5C9;
+  --bg:#F8F4EE;
+  --surface:#FFFFFF;
+  --surface-alt:#F4EDE3;
+  --ink:#231A14;
+  --muted:#6E5D50;
+  --line:#E5DBD0;
+  --line-strong:#D2C2B0;
+  --good:#1F7A4C;
+  --good-bg:#ECFDF3;
+  --good-border:#75C69B;
+  --bad:#B91C1C;
+  --bad-bg:#FEF2F2;
+  --bad-border:#E2827B;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+header{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(251,191,36,0.20) 0%, rgba(251,191,36,0) 46%),
+    linear-gradient(132deg, var(--earth-950) 0%, var(--earth-800) 54%, var(--amber-700) 100%);
+  color:#FFF;
+  padding:20px 16px 24px;
+  border-bottom:3px solid var(--gold-500);
+  box-shadow:0 4px 18px rgba(38,19,10,0.16);
+}
+header::after{
+  content:"";
+  position:absolute;
+  right:-45px;
+  top:-30px;
+  width:190px;
+  height:190px;
+  background:linear-gradient(135deg, rgba(251,191,36,0.12), rgba(255,255,255,0.02));
+  transform:rotate(24deg);
+  border-left:2px solid rgba(251,191,36,0.22);
+  pointer-events:none;
+}
+.head{max-width:1000px;margin:auto;position:relative;z-index:1}
+.brand-bar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-bottom:14px;
+  padding-bottom:11px;
+  border-bottom:1px solid rgba(253,243,230,0.16);
+}
+.brand-lockup{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  text-decoration:none;
+  user-select:none;
+}
+.brand-emblem{
+  width:38px;
+  height:38px;
+  flex:0 0 auto;
+  border-radius:10px;
+  background:rgba(255,255,255,0.09);
+  border:1px solid rgba(251,191,36,0.42);
+  padding:4px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.24);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.brand-emblem svg{width:100%;height:100%;display:block}
+.brand-wordmark{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  line-height:1;
+}
+.brand-name{
+  font-size:21px;
+  font-weight:900;
+  letter-spacing:0.08em;
+  color:#FFFFFF;
+  text-transform:uppercase;
+}
+.brand-name em{
+  font-style:normal;
+  color:var(--gold-400);
+}
+.brand-divider{
+  width:1.5px;
+  height:17px;
+  background:rgba(255,255,255,0.34);
+}
+.brand-tag{
+  font-size:11.5px;
+  font-weight:700;
+  letter-spacing:0.11em;
+  text-transform:uppercase;
+  color:#F7DEC0;
+}
+.brand-pill{
+  font-size:12px;
+  font-weight:700;
+  color:#FDE6C4;
+  background:rgba(38,19,10,0.42);
+  border:1px solid rgba(251,191,36,0.32);
+  padding:4px 10px;
+  border-radius:99px;
+  letter-spacing:0.03em;
+}
+h1{
+  font-size:clamp(21px,3.8vw,29px);
+  font-weight:850;
+  margin:0 0 5px;
+  letter-spacing:0.01em;
+  color:#FFFFFF;
+}
+header p{margin:0;color:#F3DFC8;font-size:15px}
+main{max-width:1000px;width:100%;margin:20px auto;padding:0 14px 32px;flex:1}
+.panel,.question-card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:18px;
+  margin-bottom:15px;
+  box-shadow:0 4px 14px rgba(59,30,14,0.05);
+}
+h2{font-size:20px;margin:0 0 10px;color:var(--earth-900)}
+h3{font-size:17px;margin:0 0 8px;color:var(--earth-900)}
+label{font-weight:600;color:var(--earth-900)}
+input[type="text"],input:not([type]){
+  font:inherit;
+  padding:11px 13px;
+  border:1.5px solid var(--line-strong);
+  border-radius:10px;
+  width:100%;
+  max-width:430px;
+  background:#FFFDFB;
+  color:var(--ink);
+  margin-top:6px;
+  transition:border-color .15s,box-shadow .15s;
+}
+input[type="text"]:focus,input:not([type]):focus{
+  outline:none;
+  border-color:var(--amber-600);
+  box-shadow:0 0 0 3px rgba(173,81,29,0.16);
+}
+button{
+  font:inherit;
+  font-weight:700;
+  border:0;
+  border-radius:10px;
+  padding:11px 16px;
+  cursor:pointer;
+  background:linear-gradient(180deg, var(--amber-600), var(--amber-700));
+  color:#FFF;
+  box-shadow:0 2px 6px rgba(143,67,24,0.22);
+  transition:transform .08s,filter .15s,background .15s;
+}
+button:hover:not(:disabled){filter:brightness(1.06)}
+button:active:not(:disabled){transform:translateY(1px)}
+button.secondary{
+  background:var(--surface-alt);
+  color:var(--earth-800);
+  border:1px solid var(--line-strong);
+  box-shadow:none;
+}
+button.secondary:hover:not(:disabled){background:#ECE1D2;filter:none}
+button.danger{
+  background:var(--bad-bg);
+  color:var(--bad);
+  border:1px solid #F3C3C0;
+  box-shadow:none;
+}
+button:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}
+.muted{color:var(--muted);font-size:14px}
+.recent-box{margin-top:12px}
+.recent-chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:6px}
+.chip{
+  font-size:13px;
+  font-weight:650;
+  padding:5px 11px;
+  border-radius:99px;
+  background:var(--pale);
+  color:var(--earth-800);
+  border:1px solid #E8C79E;
+  cursor:pointer;
+  box-shadow:none;
+}
+.chip:hover{background:var(--pale-strong)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:15px}
+.part{
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:14px;
+  background:var(--surface);
+  display:flex;
+  flex-direction:column;
+  gap:7px;
+  min-width:0;
+  position:relative;
+  transition:border-color .15s,box-shadow .15s;
+}
+.part:hover{border-color:var(--line-strong);box-shadow:0 4px 12px rgba(59,30,14,0.07)}
+.part.exam-card{
+  background:linear-gradient(180deg, #FFFDF9 0%, #FDF5EA 100%);
+  border-color:#E5C294;
+}
+.part-head{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.part strong{font-size:16.5px;color:var(--earth-900)}
+.part-badge{
+  font-size:11px;
+  font-weight:800;
+  padding:2px 8px;
+  border-radius:99px;
+  letter-spacing:0.04em;
+  text-transform:uppercase;
+  background:var(--surface-alt);
+  color:var(--earth-800);
+}
+.part.exam-card .part-badge{
+  background:#FDE4B8;
+  color:#7A330E;
+}
+.part small{color:var(--muted);line-height:1.4;font-size:13.5px}
+.part button{margin-top:auto;align-self:flex-start;padding:9px 13px;font-size:14px;white-space:normal}
+.hidden{display:none!important}
+.topline{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.progress{height:9px;background:#EAE0D3;border-radius:99px;overflow:hidden;margin:12px 0 4px}
+.progress span{
+  display:block;
+  height:100%;
+  background:linear-gradient(90deg, var(--amber-700), var(--gold-500));
+  width:0;
+  transition:width .25s ease;
+}
+.qnum{font-size:13.5px;color:var(--amber-700);font-weight:750}
+#originalNo{display:none!important}
+.question-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-top:12px}
+.question-nav button{
+  padding:8px 4px;
+  font-size:13.5px;
+  background:#FFF;
+  color:var(--ink);
+  border:1px solid var(--line);
+  border-radius:9px;
+  box-shadow:none;
+}
+.question-nav button.answered:not(.current){
+  background:var(--pale);
+  border-color:var(--gold-500);
+  color:var(--earth-800);
+}
+.question-nav button.nav-good:not(.current){
+  background:var(--good-bg);
+  border-color:var(--good-border);
+  color:var(--good);
+}
+.question-nav button.nav-bad:not(.current){
+  background:var(--bad-bg);
+  border-color:var(--bad-border);
+  color:var(--bad);
+}
+.question-nav button.current{
+  background:var(--earth-800);
+  color:#FFF;
+  border-color:var(--earth-800);
+  box-shadow:0 0 0 2px rgba(217,138,38,0.35);
+}
+.question-nav button:focus-visible{outline:3px solid var(--gold-500);outline-offset:2px}
+@media(min-width:600px){.question-nav{grid-template-columns:repeat(10,minmax(0,1fr))}}
+.qtext{font-size:18px;font-weight:700;margin:6px 0 12px;white-space:pre-wrap;color:var(--earth-950)}
+.hint-pill{
+  display:inline-block;
+  font-size:13px;
+  font-weight:650;
+  color:var(--earth-800);
+  background:var(--surface-alt);
+  border:1px solid var(--line);
+  padding:4px 10px;
+  border-radius:8px;
+  margin-bottom:6px;
+}
+.opt{
+  display:flex;
+  gap:10px;
+  align-items:flex-start;
+  padding:12px 13px;
+  border:1.5px solid var(--line);
+  border-radius:12px;
+  margin:9px 0;
+  cursor:pointer;
+  background:#FFF;
+  transition:border-color .12s,background .12s;
+}
+.opt:hover{border-color:var(--line-strong);background:#FFFCF8}
+.opt input{width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:var(--amber-700)}
+.opt.selected{border-color:var(--amber-600);background:var(--pale)}
+.opt.correct{border-color:var(--good);background:var(--good-bg)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.opt .letter{font-weight:800;min-width:23px;color:var(--earth-800)}
+.opt .otext{white-space:pre-wrap}
+.feedback{margin-top:12px;padding:12px 14px;border-radius:11px;font-weight:700}
+.feedback.good{background:var(--good-bg);color:var(--good);border:1px solid var(--good-border)}
+.feedback.bad{background:var(--bad-bg);color:var(--bad);border:1px solid var(--bad-border)}
+.nav{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:15px}
+.smallbtn{padding:7px 11px;font-size:13px}
+.result-summary{
+  padding:20px;
+  border-top:4px solid var(--gold-500);
+}
+.result-brand-stamp{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  color:var(--amber-700);
+  background:var(--pale);
+  border:1px solid #E9C79B;
+  padding:4px 10px;
+  border-radius:99px;
+  margin-bottom:10px;
+}
+.score-banner{
+  display:flex;
+  align-items:baseline;
+  gap:14px;
+  flex-wrap:wrap;
+  padding:14px 16px;
+  border-radius:14px;
+  background:linear-gradient(135deg, #FDF5E8 0%, #F8E8CF 100%);
+  border:1px solid #E6C79C;
+  margin:14px 0;
+}
+.score-ten{font-size:30px;font-weight:900;color:var(--earth-900);line-height:1.1}
+.score-detail{font-size:16px;font-weight:700;color:var(--amber-700)}
+.result-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 18px}
+.result-stats div{
+  background:var(--surface-alt);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:13px 8px;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+}
+.result-stats .stat-good strong{color:var(--good)}
+.result-stats .stat-bad strong{color:var(--bad)}
+.result-stats .stat-blank strong{color:var(--muted)}
+.result-stats strong{font-size:26px}
+.result-stats span{font-size:14px;font-weight:650;color:var(--muted)}
+.filter-bar{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}
+.filter-btn{
+  font-size:13.5px;
+  padding:7px 12px;
+  border-radius:99px;
+  background:var(--surface-alt);
+  color:var(--earth-800);
+  border:1px solid var(--line-strong);
+  box-shadow:none;
+}
+.filter-btn.active{
+  background:var(--earth-800);
+  color:#FFF;
+  border-color:var(--earth-800);
+}
+.review-entry{border-top:1px solid var(--line);padding:18px 0}
+.review-entry:first-child{border-top:0}
+.review-entry h3{font-size:18px;line-height:1.5;margin:9px 0 11px;color:var(--earth-950)}
+.status-tag{display:inline-block;border-radius:99px;padding:5px 12px;font-weight:800;font-size:12.5px}
+.status-tag.good{background:var(--good-bg);color:var(--good);border:1px solid var(--good-border)}
+.status-tag.bad{background:var(--bad-bg);color:var(--bad);border:1px solid var(--bad-border)}
+.status-tag.blank{background:#EFEAE3;color:#65584D;border:1px solid #D8CFC3}
+.review-line{margin:8px 0;font-size:15.5px;line-height:1.55}
+.review-line strong{font-weight:750;color:var(--earth-900)}
+footer{
+  border-top:1px solid var(--line);
+  background:#F2EAE0;
+  padding:14px 16px;
+  text-align:center;
+  font-size:13.5px;
+  color:var(--muted);
+}
+.footer-inner{
+  max-width:1000px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.footer-brand{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  font-weight:850;
+  letter-spacing:0.06em;
+  color:var(--earth-900);
+}
+.footer-brand em{font-style:normal;color:var(--amber-700)}
+.footer-brand svg{width:18px;height:18px;flex:0 0 auto}
+@media(max-width:600px){
+  main{margin-top:12px}
+  .panel,.question-card{padding:14px}
+  .grid{grid-template-columns:1fr}
+  .qtext{font-size:17px}
+  .nav button{flex:1 1 calc(50% - 6px)}
+  .result-stats strong{font-size:23px}
+  .score-ten{font-size:25px}
+  .brand-pill{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="head">
+    <div class="brand-bar">
+      <div class="brand-lockup" aria-label="Thương hiệu DYNAMO">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 68">
+            <path fill="#FFFFFF" d="M11 10 H34 L29 21 H22 V41 L11 56 Z"/>
+            <path fill="#FFFFFF" d="M41.5 10.8 C53 13 60 22 60 34 C60 47.5 50.5 57 36 57 H21.5 L27.5 46 H35 C43.2 46 48.5 41.3 48.5 34 C48.5 27.1 43.8 22.4 36.8 21.3 Z"/>
+            <polygon fill="#FBBF24" points="38.5,10 23.5,36 33,36 25.5,57 44,31 34.5,31"/>
+          </svg>
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-name">DYNA<em>MO</em></span>
+          <span class="brand-divider" aria-hidden="true"></span>
+          <span class="brand-tag">Smart Quiz Engine</span>
+        </span>
+      </div>
+      <span class="brand-pill" id="bankBadge">Hệ thống Luyện thi Chuẩn hóa</span>
+    </div>
+    <h1>ÔN TẬP CHỦ NGHĨA XÃ HỘI KHOA HỌC – 80 CÂU</h1>
+    <p>Phân phần theo số đáp án đúng · Thi tổng hợp · Theo dõi câu sai</p>
+  </div>
+</header>
+
+<main>
+<section id="home">
+  <div class="panel" id="loginPanel">
+    <h2>Thông tin người làm bài</h2>
+    <label for="learner">Nhập họ tên để lưu kết quả và danh sách câu sai riêng:</label><br>
+    <input id="learner" type="text" placeholder="Ví dụ: Nguyễn Thành Công..." autocomplete="name">
+    <div id="recentBox" class="recent-box hidden">
+      <div class="muted">Chọn nhanh hồ sơ đã lưu trên thiết bị này:</div>
+      <div id="recentChips" class="recent-chips"></div>
+    </div>
+    <p class="muted" style="margin:10px 0 0">Dữ liệu câu sai được lưu cục bộ ngay trên trình duyệt của thiết bị này (hoạt động cả khi không có mạng Internet).</p>
+    <div class="actions"><button type="button" onclick="enterApp()">Vào hệ thống ôn luyện</button></div>
+  </div>
+
+  <div id="dashboard" class="hidden">
+    <div class="panel topline">
+      <div>
+        <h2 id="welcome" style="margin-bottom:3px"></h2>
+        <div class="muted">Chọn học phần ôn tập (có kiểm tra đáp án từng câu) hoặc chế độ thi sát hạch.</div>
+      </div>
+      <button type="button" class="secondary smallbtn" onclick="switchLearner()">Đổi người làm bài</button>
+    </div>
+    <div class="grid" id="parts"></div>
+    <div class="panel">
+      <div class="topline">
+        <div>
+          <h2 style="margin-bottom:3px">Tổng hợp câu sai cần khắc phục</h2>
+          <div class="muted" id="wrongCount"></div>
+        </div>
+        <div class="actions" style="margin-top:0">
+          <button type="button" class="secondary" id="retryWrongBtn" onclick="startWrong()">Làm lại câu sai</button>
+          <button type="button" class="danger smallbtn" id="clearWrongBtn" onclick="clearWrong()">Xóa câu sai</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quiz" class="hidden">
+  <div class="panel">
+    <div class="topline">
+      <div>
+        <h2 id="quizTitle" style="margin-bottom:3px"></h2>
+        <div class="muted" id="quizSub"></div>
+      </div>
+      <button type="button" class="secondary smallbtn" onclick="confirmExitQuiz()">Thoát bài</button>
+    </div>
+    <div class="topline" style="margin-top:10px">
+      <span id="counter" class="qnum"></span>
+      <span id="answered" class="muted"></span>
+    </div>
+    <div class="progress"><span id="bar"></span></div>
+  </div>
+
+  <div class="panel">
+    <h3>Bảng điều hướng câu hỏi</h3>
+    <div class="muted">Bấm vào số thứ tự bất kỳ để chuyển nhanh đến câu muốn làm.</div>
+    <div id="questionNav" class="question-nav"></div>
+  </div>
+
+  <div class="question-card">
+    <div class="qnum" id="originalNo"></div>
+    <div class="qtext" id="questionText"></div>
+    <div id="multiHint" class="hint-pill"></div>
+    <div id="options"></div>
+    <div id="answerFeedback" class="feedback hidden"></div>
+    <div class="nav">
+      <button type="button" class="secondary" id="prevBtn" onclick="move(-1)">← Câu trước</button>
+      <button type="button" class="secondary" id="nextBtn" onclick="move(1)">Câu tiếp →</button>
+      <button type="button" class="secondary hidden" id="checkBtn" onclick="checkAnswer()">Kiểm tra đáp án</button>
+      <button type="button" id="submitBtn" onclick="submitQuiz()">Nộp bài</button>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="muted">Mẹo làm bài: Có thể chuyển qua lại giữa các câu trước khi nộp. Đối với câu có nhiều đáp án đúng, cần tích chọn đầy đủ tất cả các phương án đúng và không chọn phương án nhiễu.</div>
+  </div>
+</section>
+
+<section id="results" class="hidden">
+  <div class="panel result-summary">
+    <div class="result-brand-stamp">
+      <span>⚡ DYNAMO</span> · <span>Báo cáo kết quả bài làm</span>
+    </div>
+    <div class="topline">
+      <div>
+        <h2 style="margin-bottom:3px">Kết quả hoàn thành</h2>
+        <div id="resultSubtitle" class="muted"></div>
+      </div>
+      <div class="actions" style="margin-top:0">
+        <button type="button" onclick="retryCurrent()">Làm lại phần này</button>
+        <button type="button" class="secondary" onclick="goHome()">Về trang chủ</button>
+      </div>
+    </div>
+
+    <div class="score-banner">
+      <div class="score-ten" id="scoreTen">0.00 / 10</div>
+      <div class="score-detail" id="score"></div>
+    </div>
+
+    <div class="result-stats">
+      <div class="stat-good"><strong id="rightCount">0</strong><span>Câu đúng</span></div>
+      <div class="stat-bad"><strong id="wrongCountResult">0</strong><span>Câu sai</span></div>
+      <div class="stat-blank"><strong id="blankCount">0</strong><span>Chưa làm</span></div>
+    </div>
+
+    <div class="topline">
+      <div class="filter-bar" id="reviewFilters">
+        <button type="button" class="filter-btn active" data-filter="all" onclick="setReviewFilter('all')">Tất cả</button>
+        <button type="button" class="filter-btn" data-filter="bad" onclick="setReviewFilter('bad')">Chỉ câu sai</button>
+        <button type="button" class="filter-btn" data-filter="blank" onclick="setReviewFilter('blank')">Chưa làm</button>
+        <button type="button" class="filter-btn" data-filter="good" onclick="setReviewFilter('good')">Câu đúng</button>
+      </div>
+      <button type="button" id="toggleReview" class="secondary smallbtn" onclick="toggleReview()">Ẩn đáp án chi tiết</button>
+    </div>
+  </div>
+  <div class="panel" id="reviewPanel"><div id="review"></div></div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-brand">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 68" aria-hidden="true">
+        <rect width="68" height="68" rx="14" fill="#3B1E0E"/>
+        <path fill="#FFFFFF" d="M11 10 H34 L29 21 H22 V41 L11 56 Z"/>
+        <path fill="#FFFFFF" d="M41.5 10.8 C53 13 60 22 60 34 C60 47.5 50.5 57 36 57 H21.5 L27.5 46 H35 C43.2 46 48.5 41.3 48.5 34 C48.5 27.1 43.8 22.4 36.8 21.3 Z"/>
+        <polygon fill="#FBBF24" points="38.5,10 23.5,36 33,36 25.5,57 44,31 34.5,31"/>
+      </svg>
+      <span>DYNA<em>MO</em></span>
+    </span>
+    <span>·</span>
+    <span>Nền tảng Ôn tập &amp; Thi thử Trắc nghiệm Chuyên sâu</span>
+  </div>
+</footer>
+
+<script>
+const BANK = [{"id": 1, "q": "Đặc trưng nổi bật nhất của thời đại hiện nay là gì?", "opts": [{"letter": "A", "text": "Sự phát triển mạnh mẽ của khoa học công nghệ và cuộc Cách mạng công nghiệp lần thứ tư.", "correct": true}, {"letter": "B", "text": "Sự sụp đổ hoàn toàn của hệ thống tư bản chủ nghĩa trên toàn cầu.", "correct": false}, {"letter": "C", "text": "Sự cô lập và tách biệt hoàn toàn giữa các nền kinh tế.", "correct": false}, {"letter": "D", "text": "Sự chấm dứt mọi mâu thuẫn giai cấp và dân tộc trên thế giới.", "correct": false}]}, {"id": 2, "q": "Bản chất chính trị của nền dân chủ xã hội chủ nghĩa được thể hiện như thế nào?", "opts": [{"letter": "A", "text": "Là nền dân chủ mang bản chất của giai cấp công nhân, phục vụ quyền lực của nhân dân lao động.", "correct": true}, {"letter": "B", "text": "Thực hiện nền dân chủ đa đảng.", "correct": false}, {"letter": "C", "text": "Là sự tự do, không chịu sự quản lý của pháp luật.", "correct": false}, {"letter": "D", "text": "Là mô hình theo mẫu nền dân chủ tư sản phương Tây.", "correct": false}]}, {"id": 3, "q": "Bản chất tư tưởng của chủ nghĩa chống cộng trong tình hình mới là gì?", "opts": [{"letter": "A", "text": "Phủ nhận nền tảng lý luận của chủ nghĩa Mác - Lênin và vai trò lãnh đạo của Đảng Cộng sản.", "correct": true}, {"letter": "B", "text": "Ủng hộ các xu hướng tiến bộ xã hội của nhân dân lao động.", "correct": false}, {"letter": "C", "text": "Thúc đẩy quá trình toàn cầu hóa kinh tế công bằng.", "correct": false}, {"letter": "D", "text": "Xây dựng mô hình nhà nước phúc lợi xã hội toàn diện.", "correct": false}]}, {"id": 4, "q": "Biểu hiện của chủ nghĩa cơ hội, xét lại về mặt tổ chức trong Đảng thường dẫn đến hệ quả gì?", "opts": [{"letter": "A", "text": "Phá vỡ nguyên tắc tập trung dân chủ, gây mất đoàn kết nội bộ, bè phái, suy yếu sức chiến đấu của Đảng.", "correct": true}, {"letter": "B", "text": "Làm cho Đảng ngày càng trong sạch, vững mạnh.", "correct": false}, {"letter": "C", "text": "Thúc đẩy tinh thần sáng tạo của tất cả các đảng viên.", "correct": false}, {"letter": "D", "text": "Tăng cường mối quan hệ mật thiết giữa Đảng và nhân dân.", "correct": false}]}, {"id": 5, "q": "Biểu hiện đặc trưng của chủ nghĩa cơ hội về mặt chính trị và tư tưởng trong nội bộ Đảng hiện nay?", "opts": [{"letter": "A", "text": "Thái độ dao động, hoang mang, mất phương hướng và hoài nghi về con đường đi lên chủ nghĩa xã hội.", "correct": true}, {"letter": "B", "text": "Thấy đúng không bảo vệ, thấy sai không đấu tranh; có tư tưởng trung dung, \"dĩ hòa vi quý\" để trục lợi.", "correct": true}, {"letter": "C", "text": "Kiên định nguyên tắc tập trung dân chủ và tích cực tự phê bình, phê bình.", "correct": false}, {"letter": "D", "text": "Gương mẫu chấp hành mọi chủ trương, đường lối và nghị quyết của tổ chức Đảng cấp trên.", "correct": false}]}, {"id": 6, "q": "Biểu hiện rõ nhất của chủ nghĩa cơ hội về mặt chính trị trong phong trào cách mạng là gì?", "opts": [{"letter": "A", "text": "Vô nguyên tắc, dao động, ngả nghiêng theo dòng chảy sự kiện nhằm trục lợi cá nhân hoặc phe nhóm.", "correct": true}, {"letter": "B", "text": "Kiên định mục tiêu độc lập dân tộc và chủ nghĩa xã hội.", "correct": false}, {"letter": "C", "text": "Tuyệt đối tuân thủ các nguyên tắc tổ chức của Đảng.", "correct": false}, {"letter": "D", "text": "Tích cực đấu tranh phê bình và tự phê bình.", "correct": false}]}, {"id": 7, "q": "Cách mạng xã hội chủ nghĩa bắt đầu từ đâu sau khi giai cấp công nhân giành được chính quyền?", "opts": [{"letter": "A", "text": "Cải tạo xã hội cũ và xây dựng xã hội mới trên tất cả các lĩnh vực: kinh tế, chính trị, tư tưởng - văn hóa.", "correct": true}, {"letter": "B", "text": "Chỉ tập trung phát triển quân sự để bảo vệ biên giới.", "correct": false}, {"letter": "C", "text": "Chỉ phân chia lại ruộng đất cho nông dân.", "correct": false}, {"letter": "D", "text": "Ngừng giao thương với các nước có chế độ chính trị khác.", "correct": false}]}, {"id": 8, "q": "Cơ cấu xã hội - giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội biến đổi mang tính quy luật gắn liền với những đặc điểm nào?", "opts": [{"letter": "A", "text": "Biến đổi mang tính quy luật và chịu sự quy định của cơ cấu kinh tế nhiều thành phần.", "correct": true}, {"letter": "B", "text": "Biến đổi mang tính đa dạng, phức tạp và đan xen giữa các yếu tố cũ và mới.", "correct": true}, {"letter": "C", "text": "Biến đổi trong mối quan hệ vừa có sự xích lại gần nhau, vừa có sự đấu tranh giữa các giai cấp.", "correct": true}, {"letter": "D", "text": "Biến đổi đẩy các mâu thuẫn giai cấp lên thành các cuộc xung đột vũ trang không thể điều hòa.", "correct": false}]}, {"id": 9, "q": "Cơ cấu xã hội - giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội có những đặc điểm nổi bật nào?", "opts": [{"letter": "A", "text": "Mang tính biến đổi và đa dạng phức tạp do chịu sự quy định của nền kinh tế nhiều thành phần.", "correct": true}, {"letter": "B", "text": "Vừa có sự xích lại gần nhau giữa các giai cấp, vừa tồn tại sự đấu tranh, khác biệt.", "correct": true}, {"letter": "C", "text": "Hoàn toàn thuần nhất và không còn bất kỳ sự khác biệt nào giữa các tầng lớp lao động.", "correct": false}, {"letter": "D", "text": "Trở nên đối kháng gay gắt hơn bao giờ hết và không thể điều hòa hay liên minh.", "correct": false}]}, {"id": 10, "q": "Cuộc Cách mạng công nghiệp lần thứ tư (4.0) có tác động cốt lõi nào đến thế giới hiện nay?", "opts": [{"letter": "A", "text": "Tạo ra bước đột phá về công nghệ số, trí tuệ nhân tạo (AI), kết nối vạn vật (IoT) và làm thay đổi sâu sắc đời sống xã hội.", "correct": true}, {"letter": "B", "text": "Chỉ làm thay đổi phương thức sản xuất thủ công truyền thống.", "correct": false}, {"letter": "C", "text": "Xóa bỏ hoàn toàn vai trò của con người trong mọi lĩnh vực.", "correct": false}, {"letter": "D", "text": "Chỉ tập trung phát triển ngành nông nghiệp cơ giới hóa.", "correct": false}]}, {"id": 11, "q": "Cuộc Cách mạng công nghiệp lần thứ tư (4.0) đang tác động trực tiếp và sâu sắc đến thị trường lao động toàn cầu qua những khía cạnh nào?", "opts": [{"letter": "A", "text": "Tạo ra nguy cơ thất nghiệp lớn đối với lao động thủ công và kỹ năng thấp.", "correct": true}, {"letter": "B", "text": "Xóa bỏ hoàn toàn nhu cầu tuyển dụng nhân lực của các doanh nghiệp.", "correct": false}, {"letter": "C", "text": "Làm gia tăng nhu cầu vượt trội về nguồn nhân lực chất lượng cao và thành thạo công nghệ.", "correct": true}, {"letter": "D", "text": "Giảm mức lương trung bình của tất cả các ngành nghề xuống bằng nhau.", "correct": false}]}, {"id": 12, "q": "Cuộc Cách mạng công nghiệp lần thứ tư (4.0) đặt ra những yêu cầu cấp bách nào đối với nguồn nhân lực hiện nay?", "opts": [{"letter": "A", "text": "Phải có tư duy đổi mới sáng tạo và khả năng thích ứng cao với sự thay đổi.", "correct": true}, {"letter": "B", "text": "Phải thành thạo các kỹ năng số và năng lực làm việc trong môi trường công nghệ.", "correct": true}, {"letter": "C", "text": "Phải có khả năng tự học suốt đời để không bị tụt hậu công nghệ.", "correct": true}, {"letter": "D", "text": "Phải phát triển kỹ năng mềm, tư duy phản biện và năng lực làm việc nhóm.", "correct": true}]}, {"id": 13, "q": "Cuộc cách mạng xã hội chủ nghĩa trong giai đoạn hiện nay đối mặt với những thách thức lớn nào từ phía các thế lực thù địch?", "opts": [{"letter": "A", "text": "Chiến lược \"diễn biến hòa bình\" và bạo loạn lật đổ nhằm phá hoại từ bên trong.", "correct": true}, {"letter": "B", "text": "Sự bao vây, cấm vận kinh tế và can thiệp vũ trang từ các nước đế quốc khi có cơ hội.", "correct": true}, {"letter": "C", "text": "Việc các nước xã hội chủ nghĩa tự nguyện áp dụng mô hình kinh tế tư bản tư nhân.", "correct": false}, {"letter": "D", "text": "Phong trào công nhân quốc tế hoàn toàn ngừng hoạt động tại các nước phát triển.", "correct": false}]}, {"id": 14, "q": "Cương lĩnh dân tộc của chủ nghĩa Mác - Lênin gồm những nội dung cơ bản nào?", "opts": [{"letter": "A", "text": "Các dân tộc hoàn toàn bình đẳng.", "correct": true}, {"letter": "B", "text": "Các dân tộc có quyền tự quyết.", "correct": true}, {"letter": "C", "text": "Các dân tộc lớn có quyền ưu tiên.", "correct": false}, {"letter": "D", "text": "Các dân tộc tự tách biệt lập.", "correct": false}]}, {"id": 15, "q": "Đặc điểm nổi bật để phân biệt giai cấp công nhân hiện đại với các giai cấp khác trong xã hội là gì?", "opts": [{"letter": "A", "text": "Trực tiếp hoặc gián tiếp vận hành các công cụ sản xuất có tính chất xã hội hóa cao.", "correct": true}, {"letter": "B", "text": "Về cơ bản không có tư liệu sản xuất chủ yếu, phải bán sức lao động để sống.", "correct": true}, {"letter": "C", "text": "Là giai cấp có số lượng đông đảo nhất trong mọi hình thái kinh tế - xã hội.", "correct": false}, {"letter": "D", "text": "Là giai cấp có thu nhập cao nhất trong cơ cấu xã hội - giai cấp.", "correct": false}]}, {"id": 16, "q": "Đâu là hai xu hướng biến đổi chính về mặt chất lượng của giai cấp công nhân trong nền sản xuất hiện đại ngày nay?", "opts": [{"letter": "A", "text": "Xu hướng \"trí thức hóa\" (công nhân tri thức, công nhân áo trắng ngày càng tăng).", "correct": true}, {"letter": "B", "text": "Xu hướng làm chủ công nghệ tiên tiến, đòi hỏi chuyên môn và tay nghề cao.", "correct": true}, {"letter": "C", "text": "Xu hướng giảm dần tính kỷ luật và tính tổ chức do tác động của công nghệ.", "correct": false}, {"letter": "D", "text": "Xu hướng quay trở lại hình thức lao động thủ công để tiết kiệm năng lượng.", "correct": false}]}, {"id": 17, "q": "Đâu là lý do cốt lõi giải thích sự tồn tại lâu dài của tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội?", "opts": [{"letter": "A", "text": "Tâm lý, ý thức tôn giáo đã ăn sâu vào đời sống tinh thần của nhân dân và có tính bảo thủ lớn.", "correct": true}, {"letter": "B", "text": "Trình độ nhận thức của con người trước tự nhiên - xã hội còn hạn chế và đời sống còn nhiều rủi ro, bất trắc.", "correct": true}, {"letter": "C", "text": "Do các thế lực phản động bên ngoài ép buộc toàn bộ nhân dân phải theo đạo.", "correct": false}, {"letter": "D", "text": "Do nhà nước xã hội chủ nghĩa chủ trương dùng tôn giáo làm công cụ quản lý chính trị chính.", "correct": false}]}, {"id": 18, "q": "Đâu là những âm mưu, thủ đoạn phương hại lớn nhất của chủ nghĩa chống cộng thông qua chiến lược \"Diễn biến hòa bình\" đối với nước ta hiện nay?", "opts": [{"letter": "A", "text": "Phủ nhận, bôi nhọ và đòi xóa bỏ chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh để làm mất nền tảng tư tưởng.", "correct": true}, {"letter": "B", "text": "Tuyên truyền, kích động, xuyên tạc lịch sử nhằm phủ nhận vai trò lãnh đạo độc tôn, hợp pháp của Đảng Cộng sản Việt Nam.", "correct": true}, {"letter": "C", "text": "Thúc đẩy tư tưởng \"đa nguyên chính trị, đa đảng đối lập\" và phá hoại nguyên tắc tập trung dân chủ từ bên trong.", "correct": true}, {"letter": "D", "text": "Lợi dụng các vấn đề nhạy cảm như \"dân chủ\", \"nhân quyền\", \"dân tộc\", \"tôn giáo\" để gây bạo loạn, chia rẽ đại đoàn kết.", "correct": true}]}, {"id": 19, "q": "Đâu là những đặc điểm cơ bản của giai cấp công nhân Việt Nam hiện nay?", "opts": [{"letter": "A", "text": "Là giai cấp lãnh đạo cách mạng thông qua đội tiên phong là Đảng Cộng sản Việt Nam.", "correct": true}, {"letter": "B", "text": "Là lực lượng nòng cốt trong khối liên minh với giai cấp nông dân và đội ngũ trí thức.", "correct": true}, {"letter": "C", "text": "Đang từng bước được \"trí thức hóa\", nâng cao trình độ học vấn và tay nghề công nghệ.", "correct": true}, {"letter": "D", "text": "Đang có xu hướng giảm dần về số lượng do sự phát triển của công nghệ tự động hóa AI.", "correct": false}]}, {"id": 20, "q": "Đâu là những nội dung liên minh căn bản, mang tính quy luật giữa giai cấp công nhân với giai cấp nông dân và tầng lớp trí thức trong thời kỳ quá độ?", "opts": [{"letter": "A", "text": "Liên minh về mặt chính trị (giữ vững vai trò lãnh đạo của Đảng, bảo vệ chế độ).", "correct": true}, {"letter": "B", "text": "Liên minh về mặt kinh tế (gắn kết công nghiệp, nông nghiệp, dịch vụ và khoa học công nghệ).", "correct": true}, {"letter": "C", "text": "Liên minh về mặt văn hóa - xã hội (xây dựng nền văn hóa tiên tiến, nâng cao dân trí).", "correct": true}, {"letter": "D", "text": "Liên minh để cùng nhau chia sẻ, giải quyết các vấn đề xã hội như việc làm, xóa đói giảm nghèo.", "correct": true}]}, {"id": 21, "q": "Đâu là những nguyên nhân chính (cả chủ quan và khách quan) dẫn đến hiện tượng \"tự diễn biến\", \"tự chuyển hóa\" trong một bộ phận cán bộ, đảng viên hiện nay?", "opts": [{"letter": "A", "text": "Bản thân cán bộ lười học tập lý luận chính trị, buông lỏng việc tu dưỡng đạo đức cách mạng, dẫn đến phai nhạt lý tưởng.", "correct": true}, {"letter": "B", "text": "Chủ nghĩa cá nhân trỗi dậy, sa đọa vào lối sống thực dụng, chạy theo lợi ích vật chất ích kỷ, quyền lực và bè phái.", "correct": true}, {"letter": "C", "text": "Sự tác động, lôi kéo và kích động tinh vi của các thế lực thù địch bên ngoài qua không gian mạng và truyền thông xấu độc.", "correct": true}, {"letter": "D", "text": "Công tác kiểm tra, giám sát, kỷ luật trong Đảng ở một số nơi còn lỏng lẻo, chưa kịp thời phát hiện và xử lý nghiêm sai phạm.", "correct": true}]}, {"id": 22, "q": "Đâu là sự khác biệt cơ bản giữa \"chủ nghĩa cơ hội\" và \"chủ nghĩa xét lại\"?", "opts": [{"letter": "A", "text": "Chủ nghĩa cơ hội thiên về hành động vô nguyên tắc để trục lợi; chủ nghĩa xét lại thiên về việc sửa đổi, bóp méo nền tảng lý luận.", "correct": true}, {"letter": "B", "text": "Chủ nghĩa cơ hội chỉ xuất hiện bên ngoài Đảng, còn chủ nghĩa xét lại chỉ xuất hiện bên trong Đảng.", "correct": false}, {"letter": "C", "text": "Chủ nghĩa cơ hội ủng hộ công nhân, chủ nghĩa xét lại ủng hộ tư sản.", "correct": false}, {"letter": "D", "text": "Không có sự khác biệt.", "correct": false}]}, {"id": 23, "q": "Để bảo vệ nền tảng tư tưởng của Đảng trong tình hình mới, nhiệm vụ nào được xem là then chốt và cấp bách nhất?", "opts": [{"letter": "A", "text": "Kiên định, vận dụng sáng tạo và phát triển chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh, đồng thời chủ động bác bỏ các quan điểm sai trái.", "correct": true}, {"letter": "B", "text": "Ngừng toàn bộ việc giao lưu văn hóa với các nước tư bản.", "correct": false}, {"letter": "C", "text": "Đóng cửa toàn bộ mạng Internet trong nước để ngăn chặn luồng thông tin xấu.", "correct": false}, {"letter": "D", "text": "Tập trung toàn lực vào phát triển kinh tế tư nhân mà bỏ qua công tác tư tưởng.", "correct": false}]}, {"id": 24, "q": "Để bảo vệ vững chắc nền tảng tư tưởng của Đảng, đấu tranh hiệu quả chống chủ nghĩa chống cộng, cơ hội và xét lại, chúng ta cần tập trung thực hiện đồng bộ những giải pháp then chốt nào?", "opts": [{"letter": "A", "text": "Kiên định, vận dụng sáng tạo và phát triển chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh sát với thực tiễn thời đại mới.", "correct": true}, {"letter": "B", "text": "Tăng cường công tác giáo dục chính trị, nâng cao bản lĩnh, \"sức đề kháng\" cho cán bộ, đảng viên trước các luồng thông tin độc hại.", "correct": true}, {"letter": "C", "text": "Chủ động đấu tranh phản bác sắc bén, gỡ bỏ và xử lý nghiêm các trang mạng, bài viết xuyên tạc ý thức hệ xã hội chủ nghĩa.", "correct": true}, {"letter": "D", "text": "Giữ vững kỷ cương, siết chặt kỷ luật phát ngôn và thực hiện nghiêm túc nguyên tắc tập trung dân chủ trong tổ chức Đảng.", "correct": true}]}, {"id": 25, "q": "Để tận dụng thời cơ và vượt qua thách thức của thời đại hiện nay, Việt Nam cần tập trung thực hiện tốt các giải pháp nào?", "opts": [{"letter": "A", "text": "Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước dựa trên nền tảng khoa học, công nghệ và đổi mới sáng tạo.", "correct": true}, {"letter": "B", "text": "Tích cực, chủ động hội nhập quốc tế toàn diện, sâu rộng, linh hoạt và hiệu quả.", "correct": true}, {"letter": "C", "text": "Phát triển nguồn nhân lực chất lượng cao, đặc biệt là nhân lực trong các ngành công nghệ mũi nhọn.", "correct": true}, {"letter": "D", "text": "Khơi dậy mạnh mẽ tinh thần yêu nước, khát vọng phát triển đất nước phồn vinh, hạnh phúc.", "correct": true}]}, {"id": 26, "q": "Điểm cốt lõi mà chủ nghĩa xét lại thường tập trung công kích, đòi thay đổi trong học thuyết Mác - Lênin là gì?", "opts": [{"letter": "A", "text": "Những nguyên lý cơ bản mang tính bản chất như chuyên chính vô sản, đấu tranh giai cấp và vai trò độc tôn lãnh đạo của Đảng.", "correct": true}, {"letter": "B", "text": "Các phương pháp nghiên cứu khoa học tự nhiên.", "correct": false}, {"letter": "C", "text": "Các chính sách ngoại giao mang tính thời điểm.", "correct": false}, {"letter": "D", "text": "Quy luật phát triển của các hình thái ngôn ngữ.", "correct": false}]}, {"id": 27, "q": "Điểm khác biệt căn bản giữa nhà nước xã hội chủ nghĩa với các nhà nước bóc lột trong lịch sử là gì?", "opts": [{"letter": "A", "text": "Cơ quan quyền lực của đa số nhân dân lao động.", "correct": true}, {"letter": "B", "text": "Cơ quan quyền lực thuộc về tầng lớp trí thức.", "correct": false}, {"letter": "C", "text": "Cơ quan quyền lực thuộc tầng lớp thượng lưu.", "correct": false}, {"letter": "D", "text": "Tầng lớp trí thức có quyền ban hành mọi văn bản pháp luật.", "correct": false}]}, {"id": 28, "q": "Điểm khác biệt cơ bản của giai cấp công nhân so với các tầng lớp lao động khác là gì?", "opts": [{"letter": "A", "text": "Không sở hữu tư liệu sản xuất chủ yếu của xã hội và trực tiếp hoặc gián tiếp vận hành công cụ sản xuất mang tính xã hội hóa cao.", "correct": true}, {"letter": "B", "text": "Có trình độ học vấn cao hơn tất cả các giai cấp khác.", "correct": false}, {"letter": "C", "text": "Là giai cấp duy nhất đóng thuế cho nhà nước.", "correct": false}, {"letter": "D", "text": "Chỉ làm việc trong các nhà máy quốc doanh.", "correct": false}]}, {"id": 29, "q": "Giai cấp công nhân hiện nay trong nền sản xuất công nghiệp và dịch vụ hiện đại có đặc điểm nổi bật nào?", "opts": [{"letter": "A", "text": "Gắn liền với phương thức sản xuất tiên tiến, hiện đại.", "correct": true}, {"letter": "B", "text": "Là lực lượng sở hữu phần lớn tư liệu sản xuất chủ yếu của xã hội.", "correct": false}, {"letter": "C", "text": "Đứng ngoài các quá trình toàn cầu hóa kinh tế.", "correct": false}, {"letter": "D", "text": "Hoàn toàn lao động chân tay giản đơn.", "correct": false}]}, {"id": 30, "q": "Hai âm mưu thâm độc nhất của chủ nghĩa chống cộng khi thực hiện chiến lược \"diễn biến hòa bình\" đánh phá tư tưởng là gì?", "opts": [{"letter": "A", "text": "Kích động, chia rẽ khối đại đoàn kết toàn dân tộc và mối quan hệ mật thiết giữa Đảng với nhân dân.", "correct": true}, {"letter": "B", "text": "Phủ nhận, hạ bệ và tiến tới xóa bỏ chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh làm nền tảng kim chỉ nam.", "correct": true}, {"letter": "C", "text": "Hỗ trợ kinh tế không hoàn lại để giúp các nước xã hội chủ nghĩa phát triển công nghiệp nặng.", "correct": false}, {"letter": "D", "text": "Thúc đẩy việc nghiên cứu khoa học vũ trụ và bảo vệ môi trường toàn cầu.", "correct": false}]}, {"id": 31, "q": "Kinh tế số và chuyển đổi số trong giai đoạn hiện nay đóng vai trò như thế nào đối với các quốc gia?", "opts": [{"letter": "A", "text": "Là động lực quan trọng thúc đẩy tăng trưởng và nâng cao năng lực cạnh tranh quốc gia.", "correct": true}, {"letter": "B", "text": "Chỉ có ý nghĩa đối với các tập đoàn công nghệ lớn, không liên quan đến Nhà nước.", "correct": false}, {"letter": "C", "text": "Làm giảm sút tốc độ phát triển kinh tế chung của nhân loại.", "correct": false}, {"letter": "D", "text": "Chỉ áp dụng cho các nước thuộc châu Âu.", "correct": false}]}, {"id": 32, "q": "Khi tham gia vào các chuỗi cung ứng toàn cầu hiện nay, các doanh nghiệp thường phải đối mặt với những rủi ro lớn nào?", "opts": [{"letter": "A", "text": "Sự đứt gãy nguồn cung do xung đột địa chính trị hoặc dịch bệnh toàn cầu.", "correct": true}, {"letter": "B", "text": "Sự cạnh tranh khốc liệt về công nghệ và tiêu chuẩn bảo vệ môi trường.", "correct": true}, {"letter": "C", "text": "Việc không có bất kỳ khách hàng nào quan tâm đến sản phẩm.", "correct": false}, {"letter": "D", "text": "Việc các quốc gia cấm hoàn toàn hoạt động xuất nhập khẩu.", "correct": false}]}, {"id": 33, "q": "Luận điệu xuyên tạc phổ biến của chủ nghĩa xét lại nhằm phủ định chủ nghĩa Mác - Lênin trong tình hình mới là gì?", "opts": [{"letter": "A", "text": "Cho rằng chủ nghĩa Mác - Lênin đã lỗi thời, lạc hậu, chỉ phù hợp với thế kỷ XIX chứ không phù hợp với thời đại công nghệ số.", "correct": true}, {"letter": "B", "text": "Tuyệt đối hóa các giá trị của nền dân chủ tư sản, đòi áp dụng mô hình \"đa nguyên chính trị, đa đảng đối lập\".", "correct": true}, {"letter": "C", "text": "Cho rằng chủ nghĩa Mác - Lênin là học thuyết mở, cần được bổ sung và phát triển liên tục dựa trên thực tiễn.", "correct": false}, {"letter": "D", "text": "Khẳng định giai cấp công nhân vẫn là lực lượng đi đầu trong cuộc cách mạng công nghệ hiện đại.", "correct": false}]}, {"id": 34, "q": "Một trong những nguyên tắc cơ bản nhất để giải quyết vấn đề dân tộc theo quan điểm của chủ nghĩa Mác - Lênin là gì?", "opts": [{"letter": "A", "text": "Các dân tộc hoàn toàn bình đẳng và có quyền tự quyết.", "correct": true}, {"letter": "B", "text": "Các dân tộc lớn có quyền đồng hóa các dân tộc nhỏ.", "correct": false}, {"letter": "C", "text": "Duy trì sự biệt lập giữa các dân tộc để tránh xung đột.", "correct": false}, {"letter": "D", "text": "Dân tộc lớn có quyền tự quyết.", "correct": false}]}, {"id": 35, "q": "Một trong những thủ đoạn tinh vi của các thế lực chống cộng hiện nay là gì?", "opts": [{"letter": "A", "text": "Tách rời, đối lập tư tưởng Hồ Chí Minh với chủ nghĩa Mác - Lênin để hạ bệ cả hai.", "correct": true}, {"letter": "B", "text": "Ủng hộ phát triển kinh tế.", "correct": false}, {"letter": "C", "text": "Tuyệt đối không can thiệp vào công việc nội bộ của các nước xã hội chủ nghĩa.", "correct": false}, {"letter": "D", "text": "Ủng hộ việc xây dựng các doanh nghiệp nhà nước lớn.", "correct": false}]}, {"id": 36, "q": "Mục tiêu cuối cùng trong sứ mệnh lịch sử của giai cấp công nhân là gì?", "opts": [{"letter": "A", "text": "Xóa bỏ chế độ tư bản chủ nghĩa, xây dựng thành công chủ nghĩa xã hội và chủ nghĩa cộng sản.", "correct": true}, {"letter": "B", "text": "Giành quyền lực nhà nước về tay nhân dân lao động.", "correct": false}, {"letter": "C", "text": "Phát triển kinh tế thị trường định hướng xã hội chủ nghĩa.", "correct": false}, {"letter": "D", "text": "Nâng cao đời sống vật chất và tinh thần cho người lao động.", "correct": false}]}, {"id": 37, "q": "Nền dân chủ xã hội chủ nghĩa có điểm gì khác biệt cơ bản so với nền dân chủ tư sản?", "opts": [{"letter": "A", "text": "Là nền dân chủ rộng rãi nhất trong lịch sử, thực hiện quyền lực của đa số nhân dân lao động.", "correct": true}, {"letter": "B", "text": "Là nền dân chủ mang bản chất của giai cấp công nhân và đặt dưới sự lãnh đạo của Đảng Cộng sản.", "correct": true}, {"letter": "C", "text": "Là nền dân chủ tự do cá nhân.", "correct": false}, {"letter": "D", "text": "Là nền dân chủ hài hoà.", "correct": false}]}, {"id": 38, "q": "Nền dân chủ xã hội chủ nghĩa được xây dựng trong thời kỳ quá độ có những thuộc tính, đặc điểm cơ bản nào?", "opts": [{"letter": "A", "text": "Là nền dân chủ mang bản chất giai cấp công nhân nhưng phục vụ cho lợi ích của đa số nhân dân lao động.", "correct": true}, {"letter": "B", "text": "Là nền dân chủ có cơ sở kinh tế dựa trên chế độ công hữu về các tư liệu sản xuất chủ yếu.", "correct": true}, {"letter": "C", "text": "Là nền dân chủ lấy hệ tư tưởng Mác - Lênin làm nền tảng tinh thần chủ đạo trong xã hội.", "correct": true}, {"letter": "D", "text": "Là nền dân chủ rộng rãi nhất cho nhân dân gắn liền với việc thực hiện chuyên chính với các thế lực đi ngược lại lợi ích nhân dân.", "correct": true}]}, {"id": 39, "q": "Nội dung kinh tế trong sứ mệnh lịch sử của giai cấp công nhân trong giai đoạn hiện nay thể hiện ở chỗ nào?", "opts": [{"letter": "A", "text": "Giữ vai trò là lực lượng đi đầu trong sự nghiệp công nghiệp hóa, hiện đại hóa.", "correct": true}, {"letter": "B", "text": "Xóa bỏ hoàn toàn thành phần kinh tế tư nhân ngay lập tức.", "correct": false}, {"letter": "C", "text": "Chỉ tập trung phát triển khu vực kinh tế nhà nước.", "correct": false}, {"letter": "D", "text": "Độc quyền toàn bộ hoạt động phân phối sản phẩm xã hội.", "correct": false}]}, {"id": 40, "q": "Nội dung nào là cơ sở kinh tế - xã hội vững chắc cho khối liên minh giữa giai cấp công nhân với giai cấp nông dân và tầng lớp trí thức?", "opts": [{"letter": "A", "text": "Sự gắn kết hữu cơ giữa các ngành công nghiệp, nông nghiệp và khoa học - công nghệ.", "correct": true}, {"letter": "B", "text": "Sự tương đồng hoàn toàn về mức thu nhập trong xã hội.", "correct": false}, {"letter": "C", "text": "Việc xóa bỏ thành phần kinh tế tư nhân.", "correct": false}, {"letter": "D", "text": "Việc cào bằng mọi lợi ích vật chất giữa các tầng lớp.", "correct": false}]}, {"id": 41, "q": "Nội dung nào phản ánh đúng xu hướng biến đổi của các giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội?", "opts": [{"letter": "A", "text": "Các giai cấp, tầng lớp vừa có sự hợp tác, vừa có sự đấu tranh và xích lại gần nhau.", "correct": true}, {"letter": "B", "text": "Các giai cấp ngày càng mâu thuẫn đối kháng gay gắt hơn.", "correct": false}, {"letter": "C", "text": "Tất cả các giai cấp tự động biến mất ngay khi bắt đầu thời kỳ quá độ.", "correct": false}, {"letter": "D", "text": "Giai cấp nông dân trở thành giai cấp sở hữu toàn bộ nhà máy, xí nghiệp.", "correct": false}]}, {"id": 42, "q": "Nhà nước xã hội chủ nghĩa mang bản chất của giai cấp công nhân được gọi là gì trong lý luận của chủ nghĩa Mác - Lênin?", "opts": [{"letter": "A", "text": "Nhà nước chuyên chính vô sản.", "correct": true}, {"letter": "B", "text": "Nhà nước quân chủ lập hiến.", "correct": false}, {"letter": "C", "text": "Nhà nước tư sản tiến bộ.", "correct": false}, {"letter": "D", "text": "Cộng hòa đại nghị tư sản.", "correct": false}]}, {"id": 43, "q": "Nhận diện các đặc điểm cốt lõi để phân biệt chủ nghĩa cơ hội với chủ nghĩa Mác - Lênin chân chính là gì?", "opts": [{"letter": "A", "text": "Chủ nghĩa cơ hội lấy lợi ích ích kỷ của cá nhân hoặc phe nhóm làm tối thượng; chủ nghĩa Mác chân chính vì lợi ích giai cấp, nhân dân.", "correct": true}, {"letter": "B", "text": "Chủ nghĩa cơ hội vô nguyên tắc, sẵn sàng thỏa hiệp bừa bãi; chủ nghĩa Mác chân chính giữ vững nguyên tắc gắn liền với linh hoạt về sách lược.", "correct": true}, {"letter": "C", "text": "Chủ nghĩa cơ hội kiên định mục tiêu chiến lược lâu dài; chủ nghĩa Mác chân chính thay đổi mục tiêu theo từng ngày.", "correct": false}, {"letter": "D", "text": "Chủ nghĩa cơ hội chỉ tồn tại ở các nước tư bản; chủ nghĩa Mác chân chính chỉ tồn tại ở các nước Đông Nam Á.", "correct": false}]}, {"id": 44, "q": "Nhận diện đúng về chủ nghĩa cơ hội Tả khuynh là gì?", "opts": [{"letter": "A", "text": "Tư tưởng chủ quan, duy ý chí, nôn nóng, đốt cháy giai đoạn, đề ra những khẩu hiệu quá cao không tưởng gây hại cho cách mạng.", "correct": true}, {"letter": "B", "text": "Tư tưởng thỏa hiệp, đầu hàng, từ bỏ các nguyên tắc cách mạng để bắt tay với giai cấp tư sản.", "correct": false}, {"letter": "C", "text": "Xu hướng giữ nguyên hiện trạng, sợ đổi mới, bảo thủ.", "correct": false}, {"letter": "D", "text": "Xu hướng chỉ quan tâm đến lợi ích kinh tế trước mắt của cá nhân.", "correct": false}]}, {"id": 45, "q": "Nhận diện những biểu hiện nguy hại mang tính đặc trưng của \"chủ nghĩa cơ hội\" và \"chủ nghĩa xét lại\" về mặt tư tưởng, chính trị trong tình hình mới?", "opts": [{"letter": "A", "text": "Dao động, hoang mang, mất phương hướng và suy giảm niềm tin vào mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội.", "correct": true}, {"letter": "B", "text": "Thấy đúng không bảo vệ, thấy sai không đấu tranh, chọn lối sống trung dung, \"dĩ hòa vi quý\" nhằm trục lợi vị trí và danh vọng.", "correct": true}, {"letter": "C", "text": "Xét lại lịch sử, phủ nhận thành quả cách mạng của xương máu cha ông, hạ bệ các lãnh tụ và bóp méo lý luận kinh điển.", "correct": true}, {"letter": "D", "text": "Tuyên truyền luận điệu \"phi chính trị hóa\" lực lượng vũ trang, đòi Quân đội và Công an phải tách rời sự lãnh đạo của Đảng.", "correct": true}]}, {"id": 46, "q": "Nhân tố chủ quan quyết định thực hiện thắng lợi sứ mệnh lịch sử của giai cấp công nhân là gì?", "opts": [{"letter": "A", "text": "Sự lãnh đạo của Đảng Cộng sản.", "correct": true}, {"letter": "B", "text": "Sự liên minh giữa giai cấp công nhân với giai cấp nông dân.", "correct": false}, {"letter": "C", "text": "Sự phát triển về số lượng và chất lượng của giai cấp công nhân.", "correct": false}, {"letter": "D", "text": "Sự ủng hộ của các phong trào tiến bộ thế giới.", "correct": false}]}, {"id": 47, "q": "Những điều kiện khách quan nào quy định sứ mệnh lịch sử của giai cấp công nhân?", "opts": [{"letter": "A", "text": "Giai cấp công nhân là sản phẩm và là đại biểu của lực lượng sản xuất tiên tiến nhất.", "correct": true}, {"letter": "B", "text": "Giai cấp công nhân có địa vị kinh tế - xã hội độc lập, không phụ thuộc vào tư bản.", "correct": false}, {"letter": "C", "text": "Giai cấp công nhân có lợi ích cơ bản thống nhất với lợi ích của nhân dân lao động.", "correct": true}, {"letter": "D", "text": "Giai cấp công nhân được rèn luyện tính tổ chức, kỷ luật cao thông qua nền sản xuất đại công nghiệp.", "correct": true}]}, {"id": 48, "q": "Những nguyên tắc cơ bản mang tính quy luật trong việc giải quyết vấn đề tôn giáo của chủ nghĩa Mác - Lênin trong thời kỳ quá độ là gì?", "opts": [{"letter": "A", "text": "Tôn trọng và bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng của nhân dân.", "correct": true}, {"letter": "B", "text": "Thực hiện phân biệt đối xử nghiêm khắc về mặt kinh tế đối với người có đạo.", "correct": false}, {"letter": "C", "text": "Khắc phục dần những ảnh hưởng tiêu cực của tôn giáo phải gắn liền với quá trình cải tạo xã hội cũ, xây dựng xã hội mới.", "correct": true}, {"letter": "D", "text": "Phân biệt rõ hai mặt chính trị và tư tưởng trong giải quyết vấn đề tôn giáo.", "correct": true}]}, {"id": 49, "q": "Những nhân tố nào sau đây là biểu hiện sinh động cho sự phát triển mạnh mẽ của khoa học - công nghệ trong thời đại hiện nay?", "opts": [{"letter": "A", "text": "Sự bùng nổ của trí tuệ nhân tạo (AI) và công nghệ dữ liệu lớn (Big Data).", "correct": true}, {"letter": "B", "text": "Sự ứng dụng rộng rãi của Internet vạn vật (IoT) và điện toán đám mây.", "correct": true}, {"letter": "C", "text": "Sự tiến bộ vượt bậc trong công nghệ sinh học và y học di truyền.", "correct": true}, {"letter": "D", "text": "Sự phát triển của công nghệ năng lượng tái tạo và vật liệu mới thông minh.", "correct": true}]}, {"id": 50, "q": "Những thách thức toàn cầu lớn mà nhân loại đang phải đối mặt trong thời đại hiện nay gồm những vấn đề nào?", "opts": [{"letter": "A", "text": "Biến đổi khí hậu và ô nhiễm môi trường nghiêm trọng.", "correct": true}, {"letter": "B", "text": "Các mối đe dọa an ninh phi truyền thống như an ninh mạng, dịch bệnh và khủng bố.", "correct": true}, {"letter": "C", "text": "Sự cạn kiệt các nguồn tài nguyên thiên nhiên.", "correct": true}, {"letter": "D", "text": "Sự tan biến các nền văn hóa trên thế giới.", "correct": false}]}, {"id": 51, "q": "Quá trình \"tự diễn biến\", \"tự chuyển hóa\" trong một bộ phận cán bộ, đảng viên thường bắt nguồn từ nguyên nhân chủ quan nào?", "opts": [{"letter": "A", "text": "Buông lỏng học tập chính trị, lười tu dưỡng, rèn luyện đạo đức cách mạng dẫn đến phai nhạt lý tưởng.", "correct": true}, {"letter": "B", "text": "Chủ nghĩa cá nhân trỗi dậy, sa vào lối sống thực dụng, chạy theo danh lợi, tiền tài và địa vị.", "correct": true}, {"letter": "C", "text": "Tác động của các cuộc khủng hoảng kinh tế toàn cầu và thiên tai dịch bệnh kéo dài.", "correct": false}, {"letter": "D", "text": "Việc Đảng thực hiện luân chuyển cán bộ lãnh đạo đến các vùng sâu, vùng xa, biên giới.", "correct": false}]}, {"id": 52, "q": "Sự biến đổi của cơ cấu xã hội - giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội bị quy định bởi nhân tố nào sau đây?", "opts": [{"letter": "A", "text": "Sự biến đổi của cơ cấu kinh tế và chế độ sở hữu.", "correct": true}, {"letter": "B", "text": "Sự thay đổi mang tính ngẫu nhiên của các trào lưu tư tưởng.", "correct": false}, {"letter": "C", "text": "Ý muốn chủ quan của giai cấp lãnh đạo.", "correct": false}, {"letter": "D", "text": "Các chính sách đối ngoại của nhà nước.", "correct": false}]}, {"id": 53, "q": "Sứ mệnh lịch sử của giai cấp công nhân được xem là một nội dung mang tính chất gì?", "opts": [{"letter": "A", "text": "Vừa mang tính dân tộc vừa mang tính quốc tế.", "correct": true}, {"letter": "B", "text": "Chỉ mang tính chất quốc gia - dân tộc riêng biệt của từng nước.", "correct": false}, {"letter": "C", "text": "Chỉ mang tính chất quốc tế, không phụ thuộc vào điều kiện từng nước.", "correct": false}, {"letter": "D", "text": "Mang tính ngẫu nhiên theo từng giai đoạn lịch sử ngắn hạn.", "correct": false}]}, {"id": 54, "q": "Sứ mệnh lịch sử của giai cấp công nhân sở dĩ mang tính chất quốc tế là vì hai lý do nào sau đây?", "opts": [{"letter": "A", "text": "Lực lượng sản xuất trong thế giới hiện đại mang tính toàn cầu hóa và xã hội hóa mạnh mẽ.", "correct": true}, {"letter": "B", "text": "Bản chất bóc lột của giai cấp tư sản mang tính quốc tế nên cuộc đấu tranh của công nhân cũng phải mang tính quốc tế.", "correct": true}, {"letter": "C", "text": "Mọi quốc gia trên thế giới hiện nay đều đã hoàn thành cách mạng xã hội chủ nghĩa.", "correct": false}, {"letter": "D", "text": "Giai cấp công nhân ở tất cả các nước đều có chung một ngôn ngữ và phong tục tập quán.", "correct": false}]}, {"id": 55, "q": "Sự phát triển của mạng xã hội và truyền thông số trong giai đoạn hiện nay tạo ra thách thức lớn nào về mặt xã hội?", "opts": [{"letter": "A", "text": "Nguy cơ lan truyền tin giả (fake news), suy giảm khả năng tập trung và các vấn đề an ninh thông tin.", "correct": true}, {"letter": "B", "text": "Khiến con người không thể giao tiếp với nhau bằng lời nói.", "correct": false}, {"letter": "C", "text": "Làm cho toàn bộ hệ thống giáo dục truyền thống biến mất.", "correct": false}, {"letter": "D", "text": "Triệt tiêu nhu cầu sử dụng internet của nhân loại.", "correct": false}]}, {"id": 56, "q": "Tại sao các vấn đề an ninh phi truyền thống lại đòi hỏi sự chung tay phối hợp của tất cả các quốc gia trên thế giới?", "opts": [{"letter": "A", "text": "Vì chúng có tính chất xuyên quốc gia, không một quốc gia đơn lẻ nào tự giải quyết được.", "correct": true}, {"letter": "B", "text": "Vì tác động lan tỏa nhanh chóng và ảnh hưởng trực tiếp đến sự sống còn của nhân loại.", "correct": true}, {"letter": "C", "text": "Vì quy mô thiệt hại của chúng vô cùng lớn cả về con người, kinh tế và môi trường.", "correct": true}, {"letter": "D", "text": "Vì các thách thức này (dịch bệnh, biến đổi khí hậu...) liên kết và tác động dây chuyền lẫn nhau.", "correct": true}]}, {"id": 57, "q": "Tại sao việc đấu tranh chống chủ nghĩa chống cộng và chủ nghĩa cơ hội lại mang tính chất lâu dài và gay gắt?", "opts": [{"letter": "A", "text": "Vì chúng gắn liền với cuộc đấu tranh giai cấp, đấu tranh ý thức hệ giữa chủ nghĩa xã hội và chủ nghĩa tư bản còn diễn biến phức tạp.", "correct": true}, {"letter": "B", "text": "Vì các thế lực phản động chỉ hoạt động ngẫu nhiên.", "correct": false}, {"letter": "C", "text": "Vì đây là yêu cầu riêng biệt không mang tính quy luật của cách mạng Việt Nam.", "correct": false}, {"letter": "D", "text": "Vì lực lượng cơ hội nhiều.", "correct": false}]}, {"id": 58, "q": "Tại Việt Nam hiện nay, để xây dựng giai cấp công nhân lớn mạnh, Đảng và Nhà nước ta xác định hai nhiệm vụ trọng tâm nào?", "opts": [{"letter": "A", "text": "Chú trọng đào tạo, nâng cao trình độ học vấn, chuyên môn và kỹ năng nghề nghiệp cho công nhân.", "correct": true}, {"letter": "B", "text": "Tăng cường giáo dục chính trị, bản lĩnh giai cấp và tác phong công nghiệp cho người lao động.", "correct": true}, {"letter": "C", "text": "Giảm bớt số lượng công nhân trong các ngành công nghiệp để chuyển sang làm nông nghiệp.", "correct": false}, {"letter": "D", "text": "Tách rời tổ chức Công đoàn ra khỏi sự lãnh đạo của Đảng Cộng sản Việt Nam.", "correct": false}]}, {"id": 59, "q": "Tại Việt Nam hiện nay, giai cấp công nhân đóng vai trò như thế nào trong khối liên minh?", "opts": [{"letter": "A", "text": "Cùng với giai cấp nông dân và đội ngũ trí thức là nền tảng của khối đại đoàn kết toàn dân tộc và nhà nước pháp quyền xã hội chủ nghĩa.", "correct": true}, {"letter": "B", "text": "Là giai cấp duy nhất có quyền quản lý đất nước.", "correct": false}, {"letter": "C", "text": "Đứng ngoài khối liên minh với nông dân.", "correct": false}, {"letter": "D", "text": "Chỉ đóng vai trò hỗ trợ kinh tế.", "correct": false}]}, {"id": 60, "q": "Toàn cầu hóa hiện nay mang lại cơ hội lớn nào cho các quốc gia đang phát triển?", "opts": [{"letter": "A", "text": "Mở rộng thị trường, thu hút vốn đầu tư và tiếp thu khoa học - công nghệ mới.", "correct": true}, {"letter": "B", "text": "Xóa bỏ hoàn toàn khoảng cách giàu nghèo ngay lập tức.", "correct": false}, {"letter": "C", "text": "Không cần thực hiện công nghiệp hóa mà vẫn phát triển cao.", "correct": false}, {"letter": "D", "text": "Triệt tiêu hoàn toàn sự cạnh tranh từ bên ngoài.", "correct": false}]}, {"id": 61, "q": "Toàn cầu hóa và sự phát triển của công nghệ hiện nay mang lại những tác động tích cực nào đối với kinh tế - xã hội thế giới?", "opts": [{"letter": "A", "text": "Thúc đẩy tăng năng suất lao động và mở rộng giao thương quốc tế.", "correct": true}, {"letter": "B", "text": "Tạo điều kiện chia sẻ tri thức, khoa học kỹ thuật và kết nối toàn cầu.", "correct": true}, {"letter": "C", "text": "Xóa bỏ hoàn toàn khoảng cách giàu nghèo giữa các quốc gia.", "correct": false}, {"letter": "D", "text": "Ngăn chặn triệt để mọi nguy cơ khủng hoảng kinh tế.", "correct": false}]}, {"id": 62, "q": "Thách thức an ninh phi truyền thống nào đang đe dọa trực tiếp đến sự phát triển bền vững của các quốc gia hiện nay?", "opts": [{"letter": "A", "text": "Biến đổi khí hậu và thiên tai cực đoan.", "correct": true}, {"letter": "B", "text": "Tội phạm mạng và các mối đe dọa an ninh thông tin xuyên quốc gia.", "correct": true}, {"letter": "C", "text": "Sự sụp đổ của hệ thống tiền tệ bằng vàng.", "correct": false}, {"letter": "D", "text": "Các cuộc chiến tranh giành giật thuộc địa theo kiểu cũ.", "correct": false}]}, {"id": 63, "q": "Thách thức lớn nhất mà toàn cầu hóa và hội nhập quốc tế đặt ra đối với các nước đang phát triển là gì?", "opts": [{"letter": "A", "text": "Nguy cơ tụt hậu về kinh tế, bị lệ thuộc và xói mòn bản sắc văn hóa dân tộc.", "correct": true}, {"letter": "B", "text": "Không thể tham gia vào các tổ chức quốc tế.", "correct": false}, {"letter": "C", "text": "Thừa thãi nguồn nhân lực chất lượng cao quá mức cần thiết.", "correct": false}, {"letter": "D", "text": "Không có bất kỳ giao lưu thương mại nào diễn ra.", "correct": false}]}, {"id": 64, "q": "Theo chủ nghĩa Mác - Lênin, hai xu hướng khách quan trong sự phát triển của quan hệ dân tộc là gì?", "opts": [{"letter": "A", "text": "Các dân tộc trong từng quốc gia, thậm chí các dân tộc ở nhiều quốc gia xích lại gần nhau.", "correct": true}, {"letter": "B", "text": "Cộng đồng dân cư muốn tách ra để thành lập các quốc gia dân tộc độc lập.", "correct": true}, {"letter": "C", "text": "Các dân tộc lớn có xu hướng đồng hóa và sáp nhập các dân tộc nhỏ xung quanh.", "correct": false}, {"letter": "D", "text": "Các dân tộc hoàn toàn cắt đứt quan hệ ngoại giao để bảo vệ bản sắc tuyệt đối.", "correct": false}]}, {"id": 65, "q": "Trách nhiệm và nghĩa vụ của công dân (đặc biệt là thế hệ trẻ) đối với nhiệm vụ bảo vệ Tổ quốc trong tình hình mới hiện nay gồm những gì?", "opts": [{"letter": "A", "text": "Nâng cao tinh thần cảnh giác cách mạng, không tin và không phát tán các thông tin xấu độc, xuyên tạc.", "correct": true}, {"letter": "B", "text": "Sẵn sàng tham gia nghĩa vụ quân sự và các hoạt động giữ gìn an ninh trật tự tại địa phương.", "correct": true}, {"letter": "C", "text": "Tích cực học tập, rèn luyện nâng cao trình độ để đóng góp vào sức mạnh tổng hợp của đất nước.", "correct": true}, {"letter": "D", "text": "Chấp hành nghiêm chỉnh Hiến pháp, pháp luật và các chủ trương của Đảng, Nhà nước về quốc phòng an ninh.", "correct": true}]}, {"id": 66, "q": "Trong các nội dung liên minh (chính trị, kinh tế, văn hóa - xã hội), nội dung nào giữ vai trò quyết định nhất, là cơ sở vật chất vững chắc cho khối liên minh?", "opts": [{"letter": "A", "text": "Liên minh về kinh tế.", "correct": true}, {"letter": "B", "text": "Liên minh về chính trị.", "correct": false}, {"letter": "C", "text": "Liên minh về văn hóa - xã hội.", "correct": false}, {"letter": "D", "text": "Liên minh về quốc phòng - an ninh.", "correct": false}]}, {"id": 67, "q": "Trong giai đoạn hiện nay, mâu thuẫn cơ bản trên thế giới không chỉ là mâu thuẫn giai cấp mà còn thể hiện rõ nét qua vấn đề nào?", "opts": [{"letter": "A", "text": "An ninh phi truyền thống (biến đổi khí hậu, dịch bệnh, an ninh mạng, khủng bố...).", "correct": true}, {"letter": "B", "text": "Sự tranh giành đất đai giữa các bộ lạc cổ xưa.", "correct": false}, {"letter": "C", "text": "Việc chấm dứt hoàn toàn thương mại quốc tế.", "correct": false}, {"letter": "D", "text": "Sự biến mất của các quốc gia độc lập.", "correct": false}]}, {"id": 68, "q": "Trong giai đoạn hiện nay, nội dung chính trị - xã hội trong sứ mệnh lịch sử của giai cấp công nhân thế giới bao gồm những nhiệm vụ nào?", "opts": [{"letter": "A", "text": "Đấu tranh chống chế độ bóc lột, giành và giữ chính quyền về tay nhân dân lao động.", "correct": true}, {"letter": "B", "text": "Xây dựng và hoàn thiện nền dân chủ xã hội chủ nghĩa, bảo vệ nhà nước của nhân dân.", "correct": true}, {"letter": "C", "text": "Ngay lập tức xóa bỏ mọi hoạt động sản xuất kinh doanh của các thành phần kinh tế tư nhân.", "correct": false}, {"letter": "D", "text": "Tập trung toàn bộ nguồn lực để thực hiện các cuộc chiến tranh mở rộng lãnh thổ.", "correct": false}]}, {"id": 69, "q": "Trong khối liên minh giữa giai cấp công nhân với giai cấp nông dân và tầng lớp trí thức ở Việt Nam hiện nay, Đảng ta xác định hai nhiệm vụ chính trị - xã hội nào là cốt lõi?", "opts": [{"letter": "A", "text": "Giữ vững vai trò lãnh đạo của giai cấp công nhân thông qua Đảng Cộng sản đối với toàn xã hội.", "correct": true}, {"letter": "B", "text": "Phát huy sức mạnh của khối đại đoàn kết toàn dân tộc để xây dựng và bảo vệ Tổ quốc.", "correct": true}, {"letter": "C", "text": "Tách rời vai trò của trí thức ra khỏi quá trình phát triển để tập trung cho công - nông nghiệp.", "correct": false}, {"letter": "D", "text": "Chuyển giao toàn bộ quyền quản lý nhà nước độc quyền cho tầng lớp doanh nhân mới.", "correct": false}]}, {"id": 70, "q": "Trong lĩnh vực văn hóa - tư tưởng, sứ mệnh lịch sử của giai cấp công nhân là tập trung xây dựng hệ giá trị mới nào?", "opts": [{"letter": "A", "text": "Lao động, công bằng, dân chủ, bình đẳng và tự do.", "correct": true}, {"letter": "B", "text": "Cạnh tranh tự do, cá nhân chủ nghĩa, lợi nhuận tối đa.", "correct": false}, {"letter": "C", "text": "Khôi phục hoàn toàn các chuẩn mực văn hóa phong kiến truyền thống.", "correct": false}, {"letter": "D", "text": "Đóng cửa giao lưu văn hóa với bên ngoài.", "correct": false}]}, {"id": 71, "q": "Trọng tâm của cuộc đấu tranh chống chủ nghĩa chống cộng trên không gian mạng hiện nay bao gồm nhiệm vụ nào?", "opts": [{"letter": "A", "text": "Chủ động cung cấp thông tin chính thống, tích cực lan tỏa thông tin tốt, định hướng dư luận xã hội.", "correct": true}, {"letter": "B", "text": "Kiên quyết đấu tranh phản bác, gỡ bỏ, triệt phá các thông tin sai trái, xuyên tạc của các thế lực thù địch.", "correct": true}, {"letter": "C", "text": "Người dân không được tham gia đóng góp ý kiến hoặc phản biện các chính sách kinh tế - xã hội.", "correct": false}, {"letter": "D", "text": "Đóng cửa toàn bộ hệ thống thông tin kết nối internet quốc tế để cô lập thông tin xấu độc.", "correct": false}]}, {"id": 72, "q": "Trong tình hình mới, các thế lực chống cộng và cơ hội, xét lại thường lợi dụng triệt để phương tiện nào để tiến hành \"diễn biến hòa bình\"?", "opts": [{"letter": "A", "text": "Không gian mạng, mạng xã hội và các phương tiện truyền thông số toàn cầu.", "correct": true}, {"letter": "B", "text": "Các hội chợ thương mại quốc tế.", "correct": false}, {"letter": "C", "text": "Các diễn đàn thể thao khu vực.", "correct": false}, {"letter": "D", "text": "Hệ thống bưu chính truyền thống.", "correct": false}]}, {"id": 73, "q": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, cơ cấu xã hội nào giữ vai trò vị trí trung tâm và quyết định nhất?", "opts": [{"letter": "A", "text": "Cơ cấu xã hội - giai cấp.", "correct": true}, {"letter": "B", "text": "Cơ cấu xã hội - dân tộc.", "correct": false}, {"letter": "C", "text": "Cơ cấu xã hội - tôn giáo.", "correct": false}, {"letter": "D", "text": "Cơ cấu xã hội - nghề nghiệp.", "correct": false}]}, {"id": 74, "q": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, quan điểm của Đảng Cộng sản, Nhà nước xã hội chủ nghĩa đối với tôn giáo là gì?", "opts": [{"letter": "A", "text": "Tôn trọng và bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng của công dân.", "correct": true}, {"letter": "B", "text": "Hạn chế tất cả các hoạt động tín ngưỡng dân gian.", "correct": false}, {"letter": "C", "text": "Khuyến khích mọi người dân tham gia vào một tôn giáo chính.", "correct": false}, {"letter": "D", "text": "Xóa bỏ các cơ sở thờ tự của tôn giáo bằng biện pháp hành chính cưỡng chế.", "correct": false}]}, {"id": 75, "q": "Vấn đề biến đổi khí hậu và ô nhiễm môi trường toàn cầu hiện nay đòi hỏi điều gì từ các nước?", "opts": [{"letter": "A", "text": "Tăng cường hợp tác toàn cầu và chuyển đổi sang mô hình phát triển xanh, bền vững.", "correct": true}, {"letter": "B", "text": "Tự giải quyết riêng lẻ mà không cần hợp tác quốc tế.", "correct": false}, {"letter": "C", "text": "Tiếp tục khai thác tài nguyên thiên nhiên đến mức cạn kiệt.", "correct": false}, {"letter": "D", "text": "Ngừng mọi hoạt động sản xuất công nghiệp trên toàn thế giới.", "correct": false}]}, {"id": 76, "q": "Về mặt chính trị - xã hội, nhiệm vụ cấp bách của giai cấp công nhân và nhân dân lao động dưới sự lãnh đạo của Đảng Cộng sản là gì?", "opts": [{"letter": "A", "text": "Đấu tranh xóa bỏ ách thống trị của giai cấp tư sản và các thế lực phản động, xây dựng nhà nước pháp quyền xã hội chủ nghĩa.", "correct": true}, {"letter": "B", "text": "Giải thể tất cả các tổ chức chính trị ngoài Đảng.", "correct": false}, {"letter": "C", "text": "Đưa toàn bộ nền kinh tế trở lại hình thái tự cung tự cấp.", "correct": false}, {"letter": "D", "text": "Chỉ thực hiện cải cách hành chính trong bộ máy nhà nước.", "correct": false}]}, {"id": 77, "q": "Về mặt nội dung, sứ mệnh lịch sử của giai cấp công nhân trong giai đoạn hiện nay được thể hiện toàn diện trên những phương diện nào?", "opts": [{"letter": "A", "text": "Nội dung kinh tế (đi đầu trong công nghiệp hóa, hiện đại hóa, phát triển lực lượng sản xuất).", "correct": true}, {"letter": "B", "text": "Nội dung quốc phòng (trực tiếp tham gia và điều hành toàn bộ hệ thống vũ trang của mọi quốc gia).", "correct": false}, {"letter": "C", "text": "Nội dung chính trị - xã hội (giành và giữ chính quyền, xây dựng nền dân chủ xã hội chủ nghĩa).", "correct": true}, {"letter": "D", "text": "Nội dung văn hóa, tư tưởng (xây dựng hệ tư tưởng tiến bộ, nền văn hóa mới xã hội chủ nghĩa).", "correct": true}]}, {"id": 78, "q": "Xu hướng chuyển dịch cấu trúc quyền lực thế giới trong giai đoạn hiện nay đang diễn ra theo hướng nào?", "opts": [{"letter": "A", "text": "Từ thế giới đơn cực sang xu thế đa cực, đa trung tâm.", "correct": true}, {"letter": "B", "text": "Duy trì mãi mãi thế giới duy nhất một siêu cường thống trị tuyệt đối.", "correct": false}, {"letter": "C", "text": "Sự phân rã của toàn bộ các quốc gia thành các tiểu vương quốc độc lập.", "correct": false}, {"letter": "D", "text": "Quay lại thời kỳ chiến tranh lạnh hai cực đóng kín.", "correct": false}]}, {"id": 79, "q": "Xu thế lớn chi phối các mối quan hệ quốc tế trong giai đoạn hiện nay là gì?", "opts": [{"letter": "A", "text": "Hòa bình, hợp tác và phát triển.", "correct": true}, {"letter": "B", "text": "Đóng cửa nền kinh tế và tự cung tự cấp.", "correct": false}, {"letter": "C", "text": "Đối đầu quân sự trực diện giữa tất cả các nước lớn.", "correct": false}, {"letter": "D", "text": "Xóa bỏ hoàn toàn chủ quyền quốc gia.", "correct": false}]}, {"id": 80, "q": "Xu thế nổi bật và có tính cách mạng nhất trong sự phát triển lực lượng sản xuất của thời đại hiện nay là gì?", "opts": [{"letter": "A", "text": "Cách mạng công nghiệp lần thứ tư.", "correct": true}, {"letter": "B", "text": "Công nghiệp hóa truyền thống dựa trên cơ khí hóa.", "correct": false}, {"letter": "C", "text": "Phát triển kinh tế dựa thuần túy vào khai thác tài nguyên thiên nhiên.", "correct": false}, {"letter": "D", "text": "Trí tuệ nhân tạo (AI), dữ liệu lớn (Big Data) và chuyển đổi số.", "correct": true}]}];
+const STORAGE = 'quiz_wrong_v1_cnxhkh-80-cau';
+const META_STORAGE = 'quiz_meta_v3_cnxhkh-80-cau';
+const BANK_BY_ID = new Map(BANK.map(q => [q.id, q]));
+
+let learner = '', wrongData = {}, metaData = {last:'', names:{}}, session = null, lastConfig = null, currentFilter = 'all';
+
+const $ = id => document.getElementById(id);
+
+function loadStore(){
+  try{ wrongData = JSON.parse(localStorage.getItem(STORAGE) || '{}') || {}; }catch(e){ wrongData = {}; }
+  try{ metaData = JSON.parse(localStorage.getItem(META_STORAGE) || '{"last":"","names":{}}') || {last:'',names:{}}; }catch(e){ metaData = {last:'',names:{}}; }
+  if(!metaData.names) metaData.names = {};
+  let changed = false;
+  Object.keys(wrongData).forEach(k => {
+    if(Array.isArray(wrongData[k])){
+      const clean = wrongData[k].filter(id => BANK_BY_ID.has(id));
+      if(clean.length !== wrongData[k].length){ wrongData[k] = clean; changed = true; }
+    }else{
+      wrongData[k] = []; changed = true;
+    }
+  });
+  if(changed) saveStore();
+}
+
+function saveStore(){
+  try{
+    localStorage.setItem(STORAGE, JSON.stringify(wrongData));
+    localStorage.setItem(META_STORAGE, JSON.stringify(metaData));
+  }catch(e){}
+}
+
+function keyName(name){ return (name || learner).trim().toLocaleLowerCase('vi'); }
+
+function renderRecentLearners(){
+  loadStore();
+  const keys = Object.keys(wrongData);
+  const chipsEl = $('recentChips');
+  const boxEl = $('recentBox');
+  if(!chipsEl || !boxEl) return;
+  chipsEl.innerHTML = '';
+  if(!keys.length){ boxEl.classList.add('hidden'); return; }
+  boxEl.classList.remove('hidden');
+  keys.slice(0, 6).forEach(k => {
+    const display = metaData.names[k] || k;
+    const count = (wrongData[k] || []).length;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'chip';
+    btn.textContent = display + (count ? ' (' + count + ' câu sai)' : '');
+    btn.addEventListener('click', () => { $('learner').value = display; enterApp(); });
+    chipsEl.appendChild(btn);
+  });
+  if(metaData.last && !$('learner').value.trim()){
+    $('learner').value = metaData.last;
+  }
+}
+
+function enterApp(){
+  const v = $('learner').value.trim();
+  if(!v){ alert('Vui lòng nhập họ tên trước khi bắt đầu.'); $('learner').focus(); return; }
+  learner = v;
+  loadStore();
+  const k = keyName();
+  if(!wrongData[k]) wrongData[k] = [];
+  metaData.last = learner;
+  metaData.names[k] = learner;
+  saveStore();
+  $('loginPanel').classList.add('hidden');
+  $('dashboard').classList.remove('hidden');
+  $('welcome').textContent = 'Xin chào, ' + learner;
+  renderDashboard();
+  showOnly('home');
+}
+
+function switchLearner(){
+  $('dashboard').classList.add('hidden');
+  $('loginPanel').classList.remove('hidden');
+  $('learner').value = '';
+  renderRecentLearners();
+  $('learner').focus();
+}
+
+function showOnly(which){
+  ['home','quiz','results'].forEach(x => $(x).classList.toggle('hidden', x !== which));
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+function splitEven(arr, n){
+  const out = [];
+  if(!arr.length || n <= 0) return out;
+  const parts = Math.min(n, arr.length);
+  for(let i = 0; i < parts; i++){
+    const a = Math.floor(i * arr.length / parts);
+    const b = Math.floor((i + 1) * arr.length / parts);
+    if(b > a) out.push(arr.slice(a, b));
+  }
+  return out;
+}
+
+function makeParts(){
+  const singles = BANK.filter(q => q.opts.filter(o => o.correct).length === 1);
+  const multis = BANK.filter(q => q.opts.filter(o => o.correct).length > 1);
+  let groups = [];
+  if(singles.length && multis.length){
+    if(singles.length === 1 && multis.length >= 3){
+      groups = [singles, ...splitEven(multis, 3)];
+    }else if(multis.length === 1 && singles.length >= 3){
+      groups = [...splitEven(singles, 3), multis];
+    }else{
+      groups = [...splitEven(singles, 2), ...splitEven(multis, 2)];
+    }
+  }else if(singles.length){
+    groups = splitEven(singles, 4);
+  }else{
+    groups = splitEven(multis, 4);
+  }
+  return groups.map((g, i) => {
+    const allSingle = g.every(q => q.opts.filter(o => o.correct).length === 1);
+    const allMulti = g.every(q => q.opts.filter(o => o.correct).length > 1);
+    return {
+      name: 'Phần ' + (i + 1),
+      badge: allSingle ? '1 đáp án' : (allMulti ? 'Nhiều đáp án' : 'Ôn tập'),
+      desc: g.length + ' câu · ' + (allSingle ? 'Nhóm 1 đáp án đúng · Có kiểm tra ngay' : (allMulti ? 'Nhóm nhiều đáp án đúng · Có kiểm tra ngay' : 'Ôn tập tổng hợp')),
+      ids: g.map(q => q.id)
+    };
+  });
+}
+
+function renderDashboard(){
+  const parts = makeParts();
+  const el = $('parts');
+  el.innerHTML = '';
+  parts.forEach((p, i) => {
+    const d = document.createElement('div');
+    d.className = 'part';
+    const head = document.createElement('div');
+    head.className = 'part-head';
+    const st = document.createElement('strong'); st.textContent = p.name;
+    const bg = document.createElement('span'); bg.className = 'part-badge'; bg.textContent = p.badge;
+    head.append(st, bg);
+    const sm = document.createElement('small'); sm.textContent = p.desc;
+    const bt = document.createElement('button'); bt.type = 'button'; bt.textContent = 'Vào ôn tập';
+    bt.addEventListener('click', () => startPart(i));
+    d.append(head, sm, bt);
+    el.appendChild(d);
+  });
+
+  const nextNo = parts.length + 1;
+  const randomCount = Math.min(40, BANK.length);
+  const examConfigs = [
+    {
+      name: 'Phần ' + nextNo,
+      badge: 'Thi tổng hợp',
+      desc: 'Sát hạch toàn bộ ' + BANK.length + ' câu · Đảo câu & đáp án · Ẩn gợi ý',
+      fn: () => startAll(nextNo)
+    },
+    {
+      name: 'Phần ' + (nextNo + 1),
+      badge: 'Thi thử ' + randomCount + ' câu',
+      desc: 'Rút ngẫu nhiên ' + randomCount + ' câu từ ' + BANK.length + ' câu · Chuẩn thi thực tế',
+      fn: () => startRandom(nextNo + 1)
+    }
+  ];
+  examConfigs.forEach(cfg => {
+    const d = document.createElement('div');
+    d.className = 'part exam-card';
+    const head = document.createElement('div');
+    head.className = 'part-head';
+    const st = document.createElement('strong'); st.textContent = cfg.name;
+    const bg = document.createElement('span'); bg.className = 'part-badge'; bg.textContent = cfg.badge;
+    head.append(st, bg);
+    const sm = document.createElement('small'); sm.textContent = cfg.desc;
+    const bt = document.createElement('button'); bt.type = 'button'; bt.textContent = 'Bắt đầu thi';
+    bt.addEventListener('click', cfg.fn);
+    d.append(head, sm, bt);
+    el.appendChild(d);
+  });
+
+  const wrong = wrongData[keyName()] || [];
+  $('wrongCount').textContent = wrong.length
+    ? ('Đang lưu ' + wrong.length + ' câu làm sai gần nhất để ôn tập chuyên sâu.')
+    : 'Tuyệt vời! Hiện chưa có câu sai nào bị tồn đọng.';
+  $('retryWrongBtn').disabled = !wrong.length;
+  $('clearWrongBtn').disabled = !wrong.length;
+}
+
+function shuffle(a){
+  const x = a.slice();
+  for(let i = x.length - 1; i > 0; i--){
+    const j = Math.floor(Math.random() * (i + 1));
+    [x[i], x[j]] = [x[j], x[i]];
+  }
+  return x;
+}
+
+function shouldLockOpts(q){
+  if(q.lockOrder === true) return true;
+  const refRe = /(?:^|[^\p{L}\p{N}])(cả\s+[a-d](\s*(,|và|&|hoặc)\s*[a-d])+|(phương\s+án|đáp\s+án|ý)\s+[a-d](\s*(,|và|&|hoặc)\s*[a-d])*)(?=$|[^\p{L}\p{N}])|^\s*[a-d]\s*(,|và)\s*[a-d]\s+đều\s+(đúng|sai)|^\s*[a-d]\s+đúng\s*,?\s*[a-d]\s+sai/iu;
+  return q.opts.some(o => refRe.test(o.text));
+}
+
+function begin(title, ids, mode){
+  const validIds = ids.filter(id => BANK_BY_ID.has(id));
+  if(!validIds.length){ alert('Không tìm thấy dữ liệu câu hỏi phù hợp.'); return; }
+  const examCount = Math.min(40, validIds.length);
+  const pickedIds = mode === 'fixed'
+    ? validIds
+    : shuffle(validIds).slice(0, mode === 'random40' ? examCount : validIds.length);
+
+  session = {
+    title,
+    items: pickedIds.map(id => {
+      const q = BANK_BY_ID.get(id);
+      const clonedOpts = q.opts.map(o => ({...o}));
+      return {
+        id: q.id,
+        q: q.q,
+        opts: shouldLockOpts(q) ? clonedOpts : shuffle(clonedOpts),
+        answers: [],
+        checked: false
+      };
+    }),
+    index: 0,
+    mode,
+    submitted: false,
+    practice: !['randomAll','random40'].includes(mode)
+  };
+  lastConfig = {title, ids: validIds.slice(), mode};
+  $('quizTitle').textContent = title;
+  $('quizSub').textContent = session.items.length + ' câu · ' + (session.practice ? 'Chế độ Ôn tập (có kiểm tra đáp án)' : 'Chế độ Thi sát hạch (ẩn gợi ý số đáp án)');
+  showOnly('quiz');
+  renderQuestion();
+}
+
+function startPart(i){ const p = makeParts()[i]; begin(p.name + ' – ' + p.badge + ' (' + p.ids.length + ' câu)', p.ids, 'fixed'); }
+function startAll(pNo){ const n = pNo || (makeParts().length + 1); begin('Phần ' + n + ' – Thi tổng hợp ' + BANK.length + ' câu', BANK.map(q => q.id), 'randomAll'); }
+function startRandom(pNo){
+  const n = pNo || (makeParts().length + 2);
+  const c = Math.min(40, BANK.length);
+  begin('Phần ' + n + ' – Thi thử ' + c + ' câu ngẫu nhiên', BANK.map(q => q.id), 'random40');
+}
+function startWrong(){
+  const ids = (wrongData[keyName()] || []).filter(id => BANK_BY_ID.has(id));
+  if(!ids.length){ alert('Danh sách câu sai hiện đang trống.'); return; }
+  begin('Ôn luyện khắc phục câu sai (' + ids.length + ' câu)', ids, 'fixed');
+}
+
+function isItemCorrect(item){
+  const correctIdx = item.opts.map((o, i) => o.correct ? i : -1).filter(i => i >= 0);
+  return sameSet(item.answers, correctIdx);
+}
+
+function renderQuestion(){
+  const item = session.items[session.index], n = session.index + 1, total = session.items.length;
+  $('counter').textContent = 'Câu ' + n + ' / ' + total;
+  $('originalNo').textContent = '';
+  $('questionText').textContent = item.q;
+  const examMode = ['randomAll','random40'].includes(session.mode);
+  const multiCount = item.opts.filter(o => o.correct).length;
+  $('multiHint').textContent = examMode
+    ? ''
+    : (multiCount > 1 ? '⚡ Câu hỏi có nhiều đáp án đúng – hãy chọn đầy đủ các phương án đúng.' : 'Chọn 01 đáp án đúng nhất.');
+  $('multiHint').classList.toggle('hidden', examMode);
+
+  $('options').innerHTML = '';
+  item.opts.forEach((o, i) => {
+    const label = document.createElement('label');
+    label.className = 'opt' + (item.answers.includes(i) ? ' selected' : '');
+    if(item.checked && o.correct) label.classList.add('correct');
+    if(item.checked && item.answers.includes(i) && !o.correct) label.classList.add('wrong');
+
+    const input = document.createElement('input');
+    input.type = examMode ? 'checkbox' : (multiCount > 1 ? 'checkbox' : 'radio');
+    input.name = 'answer';
+    input.checked = item.answers.includes(i);
+    input.disabled = item.checked;
+    input.addEventListener('change', () => {
+      if(item.checked) return;
+      if(input.type === 'radio'){
+        item.answers = [i];
+      }else{
+        const set = new Set(item.answers);
+        if(input.checked) set.add(i); else set.delete(i);
+        item.answers = Array.from(set).sort((a,b) => a - b);
+      }
+      renderQuestion();
+    });
+
+    const letter = document.createElement('span');
+    letter.className = 'letter';
+    letter.textContent = String.fromCharCode(65 + i) + '.';
+
+    const txt = document.createElement('span');
+    txt.className = 'otext';
+    txt.textContent = o.text;
+
+    label.append(input, letter, txt);
+    $('options').appendChild(label);
+  });
+
+  const fb = $('answerFeedback');
+  if(item.checked){
+    const ok = isItemCorrect(item);
+    fb.className = 'feedback ' + (ok ? 'good' : 'bad');
+    const correctLetters = item.opts.map((o, i) => o.correct ? String.fromCharCode(65 + i) : null).filter(Boolean).join(', ');
+    fb.textContent = ok
+      ? 'Chính xác! Đáp án đúng: ' + correctLetters + '.'
+      : 'Chưa chính xác! Đáp án đúng phải là: ' + correctLetters + '.';
+    fb.classList.remove('hidden');
+  }else{
+    fb.className = 'feedback hidden';
+    fb.textContent = '';
+  }
+
+  $('checkBtn').classList.toggle('hidden', !session.practice);
+  $('checkBtn').disabled = !item.answers.length || item.checked;
+  $('checkBtn').textContent = item.checked ? 'Đã kiểm tra' : 'Kiểm tra đáp án';
+
+  const answeredCount = session.items.filter(x => x.answers.length > 0).length;
+  $('answered').textContent = 'Đã hoàn thành ' + answeredCount + ' / ' + total + ' câu';
+  $('bar').style.width = (total ? (answeredCount / total * 100) : 0) + '%';
+
+  $('prevBtn').disabled = session.index === 0;
+  $('nextBtn').disabled = session.index === total - 1;
+  renderQuestionNav();
+}
+
+function renderQuestionNav(){
+  const nav = $('questionNav');
+  if(!nav || !session) return;
+  nav.innerHTML = '';
+  session.items.forEach((item, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = String(i + 1).padStart(2, '0');
+    const cls = [];
+    if(i === session.index) cls.push('current');
+    if(item.checked){
+      cls.push(isItemCorrect(item) ? 'nav-good' : 'nav-bad');
+    }else if(item.answers.length){
+      cls.push('answered');
+    }
+    b.className = cls.join(' ');
+    b.setAttribute('aria-label', 'Đến câu ' + (i + 1));
+    b.setAttribute('aria-current', i === session.index ? 'step' : 'false');
+    b.addEventListener('click', () => { session.index = i; renderQuestion(); });
+    nav.appendChild(b);
+  });
+}
+
+function checkAnswer(){
+  const item = session.items[session.index];
+  if(!item.answers.length){ alert('Hãy chọn ít nhất một phương án trước khi kiểm tra.'); return; }
+  item.checked = true;
+  renderQuestion();
+}
+
+function move(d){
+  session.index = Math.max(0, Math.min(session.items.length - 1, session.index + d));
+  renderQuestion();
+}
+
+function sameSet(a, b){
+  const sa = new Set(a), sb = new Set(b);
+  if(sa.size !== sb.size) return false;
+  for(const v of sa){ if(!sb.has(v)) return false; }
+  return true;
+}
+
+function confirmExitQuiz(){
+  if(session && !session.submitted && session.items.some(x => x.answers.length > 0)){
+    if(!confirm('Bài làm hiện tại chưa được nộp. Bạn có chắc muốn thoát về trang chủ?')) return;
+  }
+  goHome();
+}
+
+function submitQuiz(){
+  const unanswered = session.items.filter(x => !x.answers.length).length;
+  if(unanswered && !confirm('Còn ' + unanswered + ' câu chưa chọn đáp án. Bạn vẫn muốn nộp bài ngay?')) return;
+
+  const wrong = new Set(wrongData[keyName()] || []);
+  let correctCount = 0, wrongCount = 0, blankCount = 0;
+
+  session.items.forEach(item => {
+    if(!item.answers.length){
+      item.isBlank = true;
+      item.isCorrect = false;
+      blankCount++;
+    }else{
+      item.isBlank = false;
+      item.isCorrect = isItemCorrect(item);
+      if(item.isCorrect){
+        correctCount++;
+        wrong.delete(item.id);
+      }else{
+        wrongCount++;
+        wrong.add(item.id);
+      }
+    }
+  });
+
+  session.submitted = true;
+  wrongData[keyName()] = Array.from(wrong).filter(id => BANK_BY_ID.has(id)).sort((a,b) => a - b);
+  saveStore();
+
+  const total = session.items.length;
+  const score10 = total ? (correctCount / total * 10).toFixed(2) : '0.00';
+  const pct = total ? Math.round(correctCount / total * 100) : 0;
+
+  $('rightCount').textContent = correctCount;
+  $('wrongCountResult').textContent = wrongCount;
+  $('blankCount').textContent = blankCount;
+  $('scoreTen').textContent = score10 + ' / 10 điểm';
+  $('score').textContent = 'Đúng ' + correctCount + '/' + total + ' câu (' + pct + '%)';
+  $('resultSubtitle').textContent = session.title + ' · Người làm bài: ' + learner;
+
+  currentFilter = 'all';
+  renderReviewList();
+  $('reviewPanel').classList.remove('hidden');
+  $('toggleReview').textContent = 'Ẩn đáp án chi tiết';
+  showOnly('results');
+}
+
+function setReviewFilter(filter){
+  currentFilter = filter;
+  document.querySelectorAll('#reviewFilters .filter-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.getAttribute('data-filter') === filter);
+  });
+  renderReviewList();
+}
+
+function renderReviewList(){
+  const container = $('review');
+  container.innerHTML = '';
+  if(!session) return;
+
+  let shown = 0;
+  session.items.forEach((item, i) => {
+    const statusKey = item.isBlank ? 'blank' : (item.isCorrect ? 'good' : 'bad');
+    if(currentFilter !== 'all' && currentFilter !== statusKey) return;
+    shown++;
+
+    const div = document.createElement('div');
+    div.className = 'review-entry';
+
+    const tag = document.createElement('span');
+    tag.className = 'status-tag ' + statusKey;
+    tag.textContent = item.isBlank ? 'CHƯA TRẢ LỜI' : (item.isCorrect ? 'CHÍNH XÁC' : 'CHƯA ĐÚNG');
+    div.appendChild(tag);
+
+    const q = document.createElement('h3');
+    q.textContent = 'Câu ' + (i + 1) + '. ' + item.q;
+    div.appendChild(q);
+
+    const chosen = item.answers.map(j => String.fromCharCode(65 + j));
+    const correctLetters = item.opts.map((o, j) => o.correct ? String.fromCharCode(65 + j) : null).filter(Boolean);
+
+    const chosenLine = document.createElement('div');
+    chosenLine.className = 'review-line';
+    const chosenTitle = document.createElement('strong');
+    chosenTitle.textContent = 'Phương án bạn chọn:';
+    chosenLine.appendChild(chosenTitle);
+    if(item.answers.length){
+      item.answers.forEach(j => {
+        const row = document.createElement('div');
+        row.textContent = String.fromCharCode(65 + j) + '. ' + item.opts[j].text;
+        chosenLine.appendChild(row);
+      });
+    }else{
+      const row = document.createElement('div');
+      row.textContent = '(Bỏ trống – không chọn)';
+      chosenLine.appendChild(row);
+    }
+    div.appendChild(chosenLine);
+
+    const correctLine = document.createElement('div');
+    correctLine.className = 'review-line';
+    const correctTitle = document.createElement('strong');
+    correctTitle.textContent = 'Đáp án chuẩn:';
+    correctLine.appendChild(correctTitle);
+    item.opts.forEach((o, j) => {
+      if(o.correct){
+        const row = document.createElement('div');
+        row.textContent = String.fromCharCode(65 + j) + '. ' + o.text;
+        correctLine.appendChild(row);
+      }
+    });
+    div.appendChild(correctLine);
+
+    if(!item.isCorrect && !item.isBlank){
+      const missing = correctLetters.filter(x => !chosen.includes(x));
+      const extra = chosen.filter(x => !correctLetters.includes(x));
+      const detail = document.createElement('div');
+      detail.className = 'review-line';
+      detail.style.color = 'var(--bad)';
+      const bits = [];
+      if(missing.length) bits.push('Còn thiếu ý đúng: ' + missing.join(', '));
+      if(extra.length) bits.push('Chọn thừa ý sai: ' + extra.join(', '));
+      detail.textContent = bits.join('  ·  ');
+      div.appendChild(detail);
+    }
+    container.appendChild(div);
+  });
+
+  if(!shown){
+    const empty = document.createElement('div');
+    empty.className = 'muted';
+    empty.style.padding = '12px 0';
+    empty.textContent = 'Không có câu hỏi nào thuộc nhóm bộ lọc này.';
+    container.appendChild(empty);
+  }
+}
+
+function toggleReview(){
+  const hidden = $('reviewPanel').classList.toggle('hidden');
+  $('toggleReview').textContent = hidden ? 'Hiện đáp án chi tiết' : 'Ẩn đáp án chi tiết';
+}
+
+function retryCurrent(){
+  if(!lastConfig) return;
+  begin(lastConfig.title, lastConfig.ids, lastConfig.mode);
+}
+
+function goHome(){
+  session = null;
+  renderDashboard();
+  showOnly('home');
+}
+
+function clearWrong(){
+  if(!confirm('Xóa toàn bộ danh sách câu sai đã lưu của "' + learner + '"?')) return;
+  wrongData[keyName()] = [];
+  saveStore();
+  renderDashboard();
+}
+
+// Khởi tạo sự kiện bàn phím & bảo vệ phiên thi
+$('learner').addEventListener('keydown', e => {
+  if(e.key === 'Enter'){ e.preventDefault(); enterApp(); }
+});
+window.addEventListener('beforeunload', e => {
+  if(session && !session.submitted && session.items.some(x => x.answers.length > 0)){
+    e.preventDefault();
+    e.returnValue = '';
+  }
+});
+if($('bankBadge')) $('bankBadge').textContent = 'Ngân hàng đề: ' + BANK.length + ' câu';
+renderRecentLearners();
+</script>
+</body>
+</html>
